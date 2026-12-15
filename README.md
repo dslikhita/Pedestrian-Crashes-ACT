@@ -64,7 +64,8 @@ Crashes peak at **8am** and **3pm**, with elevated counts through to 6pm: the sc
 **Limitation that matters:** these are counts, not rates. Canberra City probably has the most foot traffic, so it may not be the riskiest place per pedestrian.
 
 ## Interactive dashboard
-
+![Dashboard insights page](images/dashboard_insights.png)
+![Dashboard hotspot map](images/dashboard_map.png)
 The dashboard (`dashboard/pedestrian_dashboard.Rmd`) has four pages:
 
 - **Insights:** filter by year, severity and crash type; headline figures
