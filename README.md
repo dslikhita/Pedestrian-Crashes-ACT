@@ -17,7 +17,7 @@ The dataset used for this analysis was obtained from the ACT Government's open d
 Pedestrian Crashes Data (2012-2021)
 
 Key Findings:
-Pedestrian crashes make up a significant portion of on-road accidents, with around 4% resulting in fatalities.
+Pedestrian crashes make up a significant portion of on-road accidents, with around 2% resulting in fatalities.
 Crashes are more frequent during morning (8:00 AM) and evening (3:00 PM) peak hours.
 Initiatives such as road safety cameras (implemented in May 2015) have contributed to mitigating crash rates.
 COVID-19 led to an increase in pedestrian and cyclist activities, prompting the "Slower Streets" campaign to reduce traffic speeds.
