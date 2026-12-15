@@ -73,6 +73,8 @@ The dashboard (`dashboard/pedestrian_dashboard.Rmd`) has four pages:
 - **Patterns:** monthly view for a chosen year, and the trend for the top 3 suburbs
 - **Canberra map:** clustered hotspot map of every crash with a location
 
+
+
 Live version of the team dashboard: https://u3245851-alishabaniya.shinyapps.io/MagicLeap_PedestrianCrashes/
 
 ## How to run it
