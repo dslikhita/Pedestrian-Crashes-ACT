@@ -1,0 +1,564 @@
+"Crash_ID","Crash_Date","Crash_Time","Severity","Crash_Type","Pedestrians_Involved","Pedestrian_Casualties","Reported_Location","Location","Latitude","Longitude","Year","Month","Day","Weekday","Hour"
+1152106,2017-01-23,"16:00","Injury","Struck pedestrian (On Road)",1,1,"FORDE","(-35.23191, 149.054575)",-35.23191,149.054575,2017,1,23,"Monday",16
+1162345,2017-05-23,"18:45","Injury","Struck pedestrian (On Road)",1,1,"FRANKLIN","(-35.320601, 149.134962)",-35.320601,149.134962,2017,5,23,"Tuesday",18
+1152674,2016-09-05,"10:29","Injury","Struck pedestrian (Off Road)",1,1,"RED HILL","(-35.342443, 149.12875)",-35.342443,149.12875,2016,9,5,"Monday",10
+1154539,2017-03-03,"16:23","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.275373, 149.125049)",-35.275373,149.125049,2017,3,3,"Friday",16
+1155513,2017-02-15,"22:55","Property Damage Only","Struck pedestrian (On Road)",1,0,"MACQUARIE","(-35.24957, 149.070075)",-35.24957,149.070075,2017,2,15,"Wednesday",22
+1213554,2018-04-08,"02:30","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.261104, 149.108905)",-35.261104,149.108905,2018,4,8,"Sunday",2
+1153425,2017-02-18,"15:51","Injury","Struck pedestrian (Off Road)",1,1,"CHISHOLM","(-35.420837, 149.129395)",-35.420837,149.129395,2017,2,18,"Saturday",15
+1155516,2017-02-27,"16:10","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.253846, 149.085583)",-35.253846,149.085583,2017,2,27,"Monday",16
+1154362,2016-12-17,"22:30","Injury","Struck pedestrian (Off Road)",1,1,"SPENCE","(-35.19682, 149.070014)",-35.19682,149.070014,2016,12,17,"Saturday",22
+1153629,2017-01-15,"20:30","Injury","Struck pedestrian (On Road)",1,1,"BRADDON","(-35.273588, 149.14256)",-35.273588,149.14256,2017,1,15,"Sunday",20
+1154361,2016-12-17,"18:00","Injury","Struck pedestrian (Off Road)",1,1,"FLOREY","(-35.225538, 149.048216)",-35.225538,149.048216,2016,12,17,"Saturday",18
+1157002,2017-03-11,"14:50","Injury","Struck pedestrian (On Road)",1,1,"BRUCE","(-35.164537, 149.109157)",-35.164537,149.109157,2017,3,11,"Saturday",14
+1158943,2017-03-01,"16:40","Injury","Struck pedestrian (On Road)",2,2,"BRUCE","(-35.253107, 149.090986)",-35.253107,149.090986,2017,3,1,"Wednesday",16
+1160756,2017-05-10,"15:33","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.340758, 149.084671)",-35.340758,149.084671,2017,5,10,"Wednesday",15
+1160670,2017-05-19,"18:10","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.283469, 149.124506)",-35.283469,149.124506,2017,5,19,"Friday",18
+1162039,2017-05-27,"22:23","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.279596, 149.129155)",-35.279596,149.129155,2017,5,27,"Saturday",22
+1164409,2017-07-06,"13:40","Injury","Struck pedestrian (Off Road)",1,1,"HAWKER","(-35.243069, 149.038354)",-35.243069,149.038354,2017,7,6,"Thursday",13
+1164861,2017-07-25,"10:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"GOWRIE","(-35.413711, 149.109821)",-35.413711,149.109821,2017,7,25,"Tuesday",10
+1164752,2017-07-17,"17:40","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.242985, 149.071007)",-35.242985,149.071007,2017,7,17,"Monday",17
+1165055,2017-08-02,"09:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"WODEN","(-35.343624, 149.087883)",-35.343624,149.087883,2017,8,2,"Wednesday",9
+1165053,2017-08-01,"07:30","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.237065, 149.031857)",-35.237065,149.031857,2017,8,1,"Tuesday",7
+1135099,2016-05-21,"02:00","Injury","Struck pedestrian (On Road)",1,1,"FORDE","(-35.379485, 149.054824)",-35.379485,149.054824,2016,5,21,"Saturday",2
+1142102,2016-08-18,"10:30","Injury","Struck pedestrian (On Road)",1,1,"GOWRIE","(-35.413089, 149.121525)",-35.413089,149.121525,2016,8,18,"Thursday",10
+1166143,2017-08-10,"15:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"GRIFFITH","(-35.329922, 149.128388)",-35.329922,149.128388,2017,8,10,"Thursday",15
+1165998,2017-08-03,"22:30","Injury","Struck pedestrian (Off Road)",1,1,"CURTIN","(-35.3229, 149.076065)",-35.3229,149.076065,2017,8,3,"Thursday",22
+1130336,2015-12-06,"01:35","Injury","Struck pedestrian (On Road)",1,1,"GOWRIE","(-35.414536, 149.102303)",-35.414536,149.102303,2015,12,6,"Sunday",1
+1121078,2015-10-02,"00:10","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.41697, 149.102316)",-35.41697,149.102316,2015,10,2,"Friday",0
+1196873,2018-11-14,"08:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"WODEN","(-35.343459, 149.087963)",-35.343459,149.087963,2018,11,14,"Wednesday",8
+1167532,2017-09-01,"08:55","Injury","Struck pedestrian (On Road)",1,1,"HACKETT","(-35.248525, 149.136898)",-35.248525,149.136898,2017,9,1,"Friday",8
+1037852,2012-05-24,"18:30","Injury","Struck pedestrian (On Road)",1,1,"ACTON","(-35.274498, 149.117212)",-35.274498,149.117212,2012,5,24,"Thursday",18
+1168225,2017-09-12,"18:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"PHILLIP","(-35.243002, 149.068733)",-35.243002,149.068733,2017,9,12,"Tuesday",18
+1208364,2019-06-03,"15:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"WODEN","(-35.358959, 149.087672)",-35.358959,149.087672,2019,6,3,"Monday",15
+1169376,2017-09-28,"17:00","Injury","Struck pedestrian (Off Road)",1,1,"CANBERRA CITY","(-35.250945, 149.139809)",-35.250945,149.139809,2017,9,28,"Thursday",17
+1204823,2019-04-08,"07:06","Property Damage Only","Right turn into oncoming vehicle",1,0,"KAMBAH","(-35.390259, 149.078181)",-35.390259,149.078181,2019,4,8,"Monday",7
+1210107,2019-06-29,"10:10","Injury","Struck pedestrian (Off Road)",1,1,"DEAKIN","(-35.31541, 149.104103)",-35.31541,149.104103,2019,6,29,"Saturday",10
+1209457,2019-06-07,"15:40","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.285745, 149.134995)",-35.285745,149.134995,2019,6,7,"Friday",15
+1095847,2014-09-10,"15:41","Fatal","Struck pedestrian (On Road)",1,1,"MANUKA","(-35.319562, 149.135449)",-35.319562,149.135449,2014,9,10,"Wednesday",15
+1113380,2015-06-23,"08:55","Injury","Struck pedestrian (On Road)",1,1,"TUGGERANONG","(-35.423782, 149.07382)",-35.423782,149.07382,2015,6,23,"Tuesday",8
+1169588,2017-09-29,"18:45","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.278509, 149.130633)",-35.278509,149.130633,2017,9,29,"Friday",18
+1153287,2017-01-06,"13:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"WODEN","(-35.415367, 149.0745)",-35.415367,149.0745,2017,1,6,"Friday",13
+1097396,2014-09-18,"16:15","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.190823, 149.160492)",-35.190823,149.160492,2014,9,18,"Thursday",16
+1132069,2016-03-31,"17:20","Injury","Struck pedestrian (On Road)",1,1,"FORDE","(-35.415202, 149.130706)",-35.415202,149.130706,2016,3,31,"Thursday",17
+1139608,2016-05-11,"12:05","Property Damage Only","Struck pedestrian (On Road)",1,0,"CURTIN","(-35.325801, 149.082858)",-35.325801,149.082858,2016,5,11,"Wednesday",12
+1074310,2013-11-11,"16:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"TUGGERANONG","(-35.373678, 149.055586)",-35.373678,149.055586,2013,11,11,"Monday",16
+1086009,2014-04-28,"15:45","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.276069, 149.129625)",-35.276069,149.129625,2014,4,28,"Monday",15
+1061218,2013-02-10,"05:15","Injury","Struck pedestrian (On Road)",2,2,"BRADDON","(-35.2672, 149.13246)",-35.2672,149.13246,2013,2,10,"Sunday",5
+1052921,2013-01-07,"16:10","Injury","Struck pedestrian (On Road)",2,2,"BRUCE","(-35.246318, 149.101189)",-35.246318,149.101189,2013,1,7,"Monday",16
+1042939,2012-08-24,"03:25","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.279316, 149.129927)",-35.279316,149.129927,2012,8,24,"Friday",3
+1133758,2016-04-25,"16:20","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.320101, 149.137845)",-35.320101,149.137845,2016,4,25,"Monday",16
+1135036,2016-05-22,"11:45","Property Damage Only","Struck pedestrian (On Road)",1,0,"CHARNWOOD","(-35.205046, 149.034005)",-35.205046,149.034005,2016,5,22,"Sunday",11
+1070692,2013-06-18,"08:30","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.272862, 149.119297)",-35.272862,149.119297,2013,6,18,"Tuesday",8
+1167662,2017-07-12,"15:10","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.239932, 149.06637)",-35.239932,149.06637,2017,7,12,"Wednesday",15
+1113684,2015-06-18,"07:50","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.272894, 149.119504)",-35.272894,149.119504,2015,6,18,"Thursday",7
+1143573,2016-09-09,"16:30","Injury","Struck pedestrian (On Road)",1,1,"CASEY","(-35.175197, 149.090539)",-35.175197,149.090539,2016,9,9,"Friday",16
+1149756,2016-10-14,"15:35","Property Damage Only","Struck pedestrian (On Road)",1,0,"BRUCE","(-35.245794, 149.091004)",-35.245794,149.091004,2016,10,14,"Friday",15
+1132854,2016-04-15,"18:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.278018, 149.132666)",-35.278018,149.132666,2016,4,15,"Friday",18
+1107428,2015-03-27,"17:20","Property Damage Only","Struck pedestrian (Off Road)",2,0,"CANBERRA CITY","(-35.316617, 149.125001)",-35.316617,149.125001,2015,3,27,"Friday",17
+1214064,2019-08-26,"08:55","Property Damage Only","Struck pedestrian (On Road)",1,0,"WODEN","(-35.364334, 149.092459)",-35.364334,149.092459,2019,8,26,"Monday",8
+1098250,2014-10-29,"12:45","Property Damage Only","Struck pedestrian (On Road)",1,0,"PHILLIP","(-35.342995, 149.086008)",-35.342995,149.086008,2014,10,29,"Wednesday",12
+1153626,2016-09-15,"12:26","Property Damage Only","Struck pedestrian (On Road)",1,0,"FORDE","(-35.220495, 149.017773)",-35.220495,149.017773,2016,9,15,"Thursday",12
+1222436,2020-01-09,"17:20","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.306193, 149.1333)",-35.306193,149.1333,2020,1,9,"Thursday",17
+1076049,2013-11-27,"12:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.2778, 149.132374)",-35.2778,149.132374,2013,11,27,"Wednesday",12
+1108881,2015-04-25,"20:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"WATSON","(-35.248588, 149.137468)",-35.248588,149.137468,2015,4,25,"Saturday",20
+1107693,2015-03-21,"13:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.275864, 149.130507)",-35.275864,149.130507,2015,3,21,"Saturday",13
+1196096,2018-11-15,"18:30","Property Damage Only","Struck pedestrian (Off Road)",1,0,"FORDE","(-35.220794, 149.105695)",-35.220794,149.105695,2018,11,15,"Thursday",18
+1076643,2013-10-24,"11:35","Property Damage Only","Struck pedestrian (On Road)",1,0,"FYSHWICK","(-35.328966, 149.178229)",-35.328966,149.178229,2013,10,24,"Thursday",11
+1179648,2018-03-15,"11:45","Injury","Struck pedestrian (On Road)",1,1,"CASEY","(-35.156277, 149.113559)",-35.156277,149.113559,2018,3,15,"Thursday",11
+1142179,2016-08-11,"09:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"GUNGAHLIN","(-35.186149, 149.138564)",-35.186149,149.138564,2016,8,11,"Thursday",9
+1118896,2015-05-22,"12:30","Injury","Struck pedestrian (On Road)",1,1,"FYSHWICK","(-35.328325, 149.177771)",-35.328325,149.177771,2015,5,22,"Friday",12
+1169739,2017-10-04,"08:45","Injury","Struck pedestrian (On Road)",1,1,"KINGSTON","(-35.275589, 149.1283)",-35.275589,149.1283,2017,10,4,"Wednesday",8
+1170178,2017-08-25,"15:09","Property Damage Only","Struck pedestrian (On Road)",1,0,"LYONS","(-35.349465, 149.084402)",-35.349465,149.084402,2017,8,25,"Friday",15
+1177656,2018-02-16,"07:45","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.427913, 149.08407)",-35.427913,149.08407,2018,2,16,"Friday",7
+1170770,2017-10-24,"12:55","Injury","Struck pedestrian (On Road)",1,1,"CASEY","(-35.277379, 149.125339)",-35.277379,149.125339,2017,10,24,"Tuesday",12
+1078965,2014-01-08,"21:55","Property Damage Only","Struck pedestrian (On Road)",1,0,"MAJURA","(-35.307394, 149.1706)",-35.307394,149.1706,2014,1,8,"Wednesday",21
+1203469,2019-03-13,"13:05","Property Damage Only","Struck pedestrian (On Road)",1,0,"CASEY","(-35.277672, 149.132085)",-35.277672,149.132085,2019,3,13,"Wednesday",13
+1114831,2015-07-10,"09:55","Injury","Struck pedestrian (Off Road)",1,1,"MAJURA","(-35.302513, 149.169366)",-35.302513,149.169366,2015,7,10,"Friday",9
+1171421,2017-10-31,"17:30","Injury","Struck pedestrian (Off Road)",1,1,"CANBERRA CITY","(-35.405135, 149.101108)",-35.405135,149.101108,2017,10,31,"Tuesday",17
+1171675,2017-11-06,"09:20","Injury","Struck pedestrian (On Road)",1,1,"KINGSTON","(-35.316297, 149.142188)",-35.316297,149.142188,2017,11,6,"Monday",9
+1172023,2017-11-08,"07:40","Injury","Struck pedestrian (On Road)",1,1,"DEAKIN","(-35.3223, 149.098876)",-35.3223,149.098876,2017,11,8,"Wednesday",7
+1204582,2019-03-18,"07:45","Injury","Struck pedestrian (Off Road)",1,1,"BRUCE","(-35.178893, 149.122127)",-35.178893,149.122127,2019,3,18,"Monday",7
+1208477,2019-06-07,"08:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"FLOREY","(-35.22508, 149.041393)",-35.22508,149.041393,2019,6,7,"Friday",8
+1172928,2017-11-23,"12:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"KINGSTON","(-35.314533, 149.145921)",-35.314533,149.145921,2017,11,23,"Thursday",12
+1175554,2018-01-01,"23:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"FLOREY","(-35.236188, 149.041874)",-35.236188,149.041874,2018,1,1,"Monday",23
+1173135,2017-11-22,"21:00","Injury","Struck pedestrian (On Road)",1,1,"HOLT","(-35.425916, 149.131994)",-35.425916,149.131994,2017,11,22,"Wednesday",21
+1212886,2019-08-10,"20:30","Injury","Struck pedestrian (On Road)",1,1,"TUGGERANONG","(-35.304403, 149.063315)",-35.304403,149.063315,2019,8,10,"Saturday",20
+1174151,2017-12-08,"08:45","Injury","Struck pedestrian (On Road)",1,1,"CHISHOLM","(-35.275606, 149.128132)",-35.275606,149.128132,2017,12,8,"Friday",8
+1229267,2020-06-17,"12:14","Property Damage Only","Struck pedestrian (On Road)",1,0,"KAMBAH","(-35.378183, 149.060623)",-35.378183,149.060623,2020,6,17,"Wednesday",12
+1214429,2019-09-03,"07:26","Injury","Struck pedestrian (On Road)",1,1,"RICHARDSON","(-35.41944, 149.113879)",-35.41944,149.113879,2019,9,3,"Tuesday",7
+1214139,2019-08-06,"12:16","Property Damage Only","Struck pedestrian (Off Road)",1,0,"LYNEHAM","(-35.201011, 149.149205)",-35.201011,149.149205,2019,8,6,"Tuesday",12
+1176378,2018-01-18,"09:25","Property Damage Only","Struck pedestrian (Off Road)",1,0,"WODEN","(-35.366357, 149.112882)",-35.366357,149.112882,2018,1,18,"Thursday",9
+1176377,2018-01-17,"11:05","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.197628, 149.118419)",-35.197628,149.118419,2018,1,17,"Wednesday",11
+1164056,2017-06-04,"06:55","Injury","Struck pedestrian (Off Road)",1,1,"YARRALUMLA","(-35.299954, 149.112149)",-35.299954,149.112149,2017,6,4,"Sunday",6
+1214890,2018-02-17,"20:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.277617, 149.13171)",-35.277617,149.13171,2018,2,17,"Saturday",20
+1176111,2018-01-16,"12:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"CAMPBELL","(-35.30054, 149.168274)",-35.30054,149.168274,2018,1,16,"Tuesday",12
+1176174,2017-11-27,"09:10","Injury","Struck pedestrian (On Road)",1,1,"FYSHWICK","(-35.329429, 149.173601)",-35.329429,149.173601,2017,11,27,"Monday",9
+1175736,2017-10-28,"11:15","Injury","Struck pedestrian (On Road)",1,1,"FORDE","(-35.387792, 149.050746)",-35.387792,149.050746,2017,10,28,"Saturday",11
+1177028,2018-02-06,"18:00","Injury","Struck pedestrian (On Road)",1,1,"BRUCE","(-35.24886, 149.09038)",-35.24886,149.09038,2018,2,6,"Tuesday",18
+1177239,2018-02-07,"16:30","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.274547, 149.132574)",-35.274547,149.132574,2018,2,7,"Wednesday",16
+1178553,2018-03-02,"19:15","Injury","Struck pedestrian (On Road)",1,1,"HACKETT","(-35.246944, 149.164037)",-35.246944,149.164037,2018,3,2,"Friday",19
+1178704,2018-03-04,"12:25","Property Damage Only","Struck pedestrian (On Road)",1,0,"AINSLIE","(-35.262358, 149.145263)",-35.262358,149.145263,2018,3,4,"Sunday",12
+1146614,2016-10-18,"17:33","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.278412, 149.126316)",-35.278412,149.126316,2016,10,18,"Tuesday",17
+1179254,2018-03-09,"13:30","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.247267, 149.068498)",-35.247267,149.068498,2018,3,9,"Friday",13
+1179889,2018-03-03,"14:00","Injury","Struck pedestrian (On Road)",1,1,"FYSHWICK","(-35.325909, 149.172848)",-35.325909,149.172848,2018,3,3,"Saturday",14
+1181154,2018-03-26,"16:45","Injury","Struck pedestrian (On Road)",1,1,"TUGGERANONG","(-35.414494, 149.066802)",-35.414494,149.066802,2018,3,26,"Monday",16
+1182053,2017-04-19,"08:30","Property Damage Only","Struck pedestrian (On Road)",2,0,"WODEN","(-35.364266, 149.095318)",-35.364266,149.095318,2017,4,19,"Wednesday",8
+1193575,2018-10-04,"12:20","Injury","Struck pedestrian (On Road)",1,1,"WANNIASSA","(-35.412738, 149.083763)",-35.412738,149.083763,2018,10,4,"Thursday",12
+1172898,2017-11-09,"07:35","Injury","Struck pedestrian (On Road)",1,1,"KAMBAH","(-35.379904, 149.076731)",-35.379904,149.076731,2017,11,9,"Thursday",7
+1137078,2016-06-16,"19:10","Injury","Struck pedestrian (On Road)",1,1,"TUGGERANONG","(-35.373888, 149.056862)",-35.373888,149.056862,2016,6,16,"Thursday",19
+1193562,2018-09-25,"12:00","Injury","Struck pedestrian (On Road)",1,1,"PHILLIP","(-35.347944, 149.084695)",-35.347944,149.084695,2018,9,25,"Tuesday",12
+1086998,2014-05-23,"15:38","Injury","Struck pedestrian (On Road)",1,1,"HUME","(-35.402137, 149.14783)",-35.402137,149.14783,2014,5,23,"Friday",15
+1206501,2019-05-10,"18:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.456268, 149.092696)",-35.456268,149.092696,2019,5,10,"Friday",18
+1194546,2018-10-18,"19:10","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.315556, 149.140357)",-35.315556,149.140357,2018,10,18,"Thursday",19
+1194734,2018-10-26,"08:04","Injury","Struck pedestrian (On Road)",1,1,"FLOREY","(-35.224068, 149.043193)",-35.224068,149.043193,2018,10,26,"Friday",8
+1195199,2018-11-02,"18:30","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.237588, 149.03153)",-35.237588,149.03153,2018,11,2,"Friday",18
+1122800,2015-10-31,"00:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"AMAROO","(-35.172973, 149.12335)",-35.172973,149.12335,2015,10,31,"Saturday",0
+1148997,2016-12-05,"08:59","Injury","Struck pedestrian (On Road)",1,1,"HARRISON","(-35.195951, 149.152383)",-35.195951,149.152383,2016,12,5,"Monday",8
+1182054,2017-05-04,"15:30","Injury","Struck pedestrian (On Road)",1,1,"ISABELLA PLAINS","(-35.425209, 149.090418)",-35.425209,149.090418,2017,5,4,"Thursday",15
+1078844,2014-01-22,"12:20","Injury","Struck pedestrian (On Road)",1,1,"DEAKIN","(-35.321311, 149.093204)",-35.321311,149.093204,2014,1,22,"Wednesday",12
+1215003,2018-07-10,"11:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.278447, 149.129534)",-35.278447,149.129534,2018,7,10,"Tuesday",11
+1098546,2014-11-12,"19:54","Injury","Struck pedestrian (On Road)",1,1,"FORDE","(-35.166706, 149.145543)",-35.166706,149.145543,2014,11,12,"Wednesday",19
+1104840,2014-03-25,"12:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"GUNGAHLIN","(-35.180311, 149.13604)",-35.180311,149.13604,2014,3,25,"Tuesday",12
+1193810,2018-10-04,"12:46","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.278001, 149.133143)",-35.278001,149.133143,2018,10,4,"Thursday",12
+1186092,2018-06-15,"18:55","Property Damage Only","Struck pedestrian (On Road)",1,0,"ACTON","(-35.379947, 149.057449)",-35.379947,149.057449,2018,6,15,"Friday",18
+1046959,2012-09-23,"14:00","Injury","Struck pedestrian (On Road)",1,0,"TURNER","(-35.260406, 149.131073)",-35.260406,149.131073,2012,9,23,"Sunday",14
+1110354,2015-05-14,"08:30","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.305867, 149.133111)",-35.305867,149.133111,2015,5,14,"Thursday",8
+1073294,2013-02-09,"08:25","Property Damage Only","Struck pedestrian (On Road)",1,0,"WODEN","(-35.279192, 149.130523)",-35.279192,149.130523,2013,2,9,"Saturday",8
+1166819,2017-07-31,"12:10","Injury","Struck pedestrian (Off Road)",1,1,"GARRAN","(-35.335683, 149.111892)",-35.335683,149.111892,2017,7,31,"Monday",12
+1108346,2015-04-09,"08:45","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.275659, 149.128623)",-35.275659,149.128623,2015,4,9,"Thursday",8
+1194166,2018-10-15,"13:02","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.248157, 149.133119)",-35.248157,149.133119,2018,10,15,"Monday",13
+1048741,2012-10-27,"23:20","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.267671, 149.130981)",-35.267671,149.130981,2012,10,27,"Saturday",23
+1030345,2012-03-05,"16:35","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.181466, 149.128234)",-35.181466,149.128234,2012,3,5,"Monday",16
+1141984,2016-08-10,"18:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"WODEN","(-35.363657, 149.092449)",-35.363657,149.092449,2016,8,10,"Wednesday",18
+1223000,2020-02-06,"16:30","Injury","Struck pedestrian (On Road)",1,1,"BRADDON","(-35.27594, 149.131211)",-35.27594,149.131211,2020,2,6,"Thursday",16
+1229344,2020-03-10,"18:42","Injury","Collision with parked vehicle",1,1,"RIVETT","(-35.343665, 149.034455)",-35.343665,149.034455,2020,3,10,"Tuesday",18
+1198852,2018-12-17,"18:10","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.278206, 149.126356)",-35.278206,149.126356,2018,12,17,"Monday",18
+1076866,2013-12-14,"10:15","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.186539, 149.124745)",-35.186539,149.124745,2013,12,14,"Saturday",10
+1028555,2012-02-10,"15:10","Injury","Struck pedestrian (Off Road)",1,1,"CURTIN","(-35.324119, 149.085556)",-35.324119,149.085556,2012,2,10,"Friday",15
+1246617,2021-03-04,"08:05","Injury","Other - Vehicle to Vehicle",3,3,"CANBERRA CITY","(-35.236711, 149.054183)",-35.236711,149.054183,2021,3,4,"Thursday",8
+1084394,2014-04-17,"18:00","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.185704, 149.135882)",-35.185704,149.135882,2014,4,17,"Thursday",18
+1189725,2018-08-06,"08:20","Injury","Struck pedestrian (On Road)",1,1,"BRUCE","(-35.275215, 149.114826)",-35.275215,149.114826,2018,8,6,"Monday",8
+1182487,2018-04-26,"14:30","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.270304, 149.130341)",-35.270304,149.130341,2018,4,26,"Thursday",14
+1182752,2018-04-29,"18:50","Injury","Struck pedestrian (On Road)",1,1,"DICKSON","(-35.253911, 149.139054)",-35.253911,149.139054,2018,4,29,"Sunday",18
+1223007,2020-02-07,"15:05","Injury","Struck pedestrian (Off Road)",1,1,"DICKSON","(-35.459003, 149.095634)",-35.459003,149.095634,2020,2,7,"Friday",15
+1182827,2017-12-20,"21:40","Injury","Struck pedestrian (On Road)",1,1,"TUGGERANONG","(-35.45133, 149.091331)",-35.45133,149.091331,2017,12,20,"Wednesday",21
+1217014,2019-10-18,"09:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.278112, 149.126451)",-35.278112,149.126451,2019,10,18,"Friday",9
+1182947,2018-05-04,"15:21","Property Damage Only","Struck pedestrian (On Road)",1,0,"TUGGERANONG","(-35.415595, 149.067592)",-35.415595,149.067592,2018,5,4,"Friday",15
+1183319,2018-05-07,"15:00","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.362132, 149.098885)",-35.362132,149.098885,2018,5,7,"Monday",15
+1183320,2018-05-09,"14:00","Injury","Struck pedestrian (On Road)",2,2,"CANBERRA CITY","(-35.277155, 149.129635)",-35.277155,149.129635,2018,5,9,"Wednesday",14
+1183305,2017-08-24,"19:00","Injury","Struck pedestrian (On Road)",1,1,"AINSLIE","(-35.276642, 149.14252)",-35.276642,149.14252,2017,8,24,"Thursday",19
+1183844,2017-04-30,"09:40","Injury","Struck pedestrian (On Road)",1,1,"BRADDON","(-35.346002, 149.087066)",-35.346002,149.087066,2017,4,30,"Sunday",9
+1184228,2018-05-21,"18:09","Injury","Struck pedestrian (On Road)",1,1,"PHILLIP","(-35.246863, 149.154825)",-35.246863,149.154825,2018,5,21,"Monday",18
+1112093,2015-05-29,"08:40","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.276713, 149.13408)",-35.276713,149.13408,2015,5,29,"Friday",8
+1215789,2019-09-24,"07:45","Injury","Struck pedestrian (Off Road)",1,1,"HOLT","(-35.475051, 149.099517)",-35.475051,149.099517,2019,9,24,"Tuesday",7
+1204880,2019-03-09,"07:48","Injury","Struck pedestrian (Off Road)",1,1,"CANBERRA CITY","(-35.275767, 149.129503)",-35.275767,149.129503,2019,3,9,"Saturday",7
+1186829,2018-06-25,"12:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.278368, 149.13291)",-35.278368,149.13291,2018,6,25,"Monday",12
+1185893,2018-06-03,"09:45","Property Damage Only","Struck pedestrian (On Road)",1,0,"GUNGAHLIN","(-35.265651, 149.137949)",-35.265651,149.137949,2018,6,3,"Sunday",9
+1108955,2015-04-24,"07:40","Injury","Struck pedestrian (On Road)",1,1,"TURNER","(-35.260511, 149.132038)",-35.260511,149.132038,2015,4,24,"Friday",7
+1190145,2018-08-13,"14:45","Injury","Struck pedestrian (On Road)",1,1,"TUGGERANONG","(-35.416981, 149.068525)",-35.416981,149.068525,2018,8,13,"Monday",14
+1216206,2019-08-12,"09:12","Injury","Struck pedestrian (Off Road)",1,1,"CANBERRA CITY","(-35.275692, 149.129686)",-35.275692,149.129686,2019,8,12,"Monday",9
+1158225,2017-04-14,"05:50","Injury","Struck pedestrian (Off Road)",1,1,"AINSLIE","(-35.281343, 149.131597)",-35.281343,149.131597,2017,4,14,"Friday",5
+1031897,2012-03-26,"16:02","Property Damage Only","Struck pedestrian (On Road)",1,0,"AINSLIE","(-35.281722, 149.131816)",-35.281722,149.131816,2012,3,26,"Monday",16
+1190559,2018-08-07,"17:57","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.273039, 149.130014)",-35.273039,149.130014,2018,8,7,"Tuesday",17
+1190231,2018-02-23,"18:20","Fatal","Struck pedestrian (On Road)",1,1,"BRUCE","(-35.197864, 149.111976)",-35.197864,149.111976,2018,2,23,"Friday",18
+1216680,2019-10-11,"15:40","Property Damage Only","Struck pedestrian (On Road)",1,0,"FORREST","(-35.315005, 149.131527)",-35.315005,149.131527,2019,10,11,"Friday",15
+1104852,2014-04-10,"18:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.283632, 149.124606)",-35.283632,149.124606,2014,4,10,"Thursday",18
+1190633,2018-08-03,"06:37","Injury","Struck pedestrian (On Road)",1,1,"BARTON","(-35.309569, 149.137233)",-35.309569,149.137233,2018,8,3,"Friday",6
+1052136,2012-12-12,"14:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"BRADDON","(-35.278745, 149.133994)",-35.278745,149.133994,2012,12,12,"Wednesday",14
+1105729,2015-02-24,"12:25","Property Damage Only","Struck pedestrian (Off Road)",1,0,"CANBERRA CITY","(-35.278691, 149.134132)",-35.278691,149.134132,2015,2,24,"Tuesday",12
+1196899,2018-11-28,"16:10","Property Damage Only","Struck pedestrian (Off Road)",1,0,"GUNGAHLIN","(-35.278335, 149.135047)",-35.278335,149.135047,2018,11,28,"Wednesday",16
+1182390,2018-04-16,"17:20","Property Damage Only","Struck pedestrian (Off Road)",2,0,"GUNGAHLIN","(-35.278335, 149.135047)",-35.278335,149.135047,2018,4,16,"Monday",17
+1230209,2020-07-07,"12:10","Property Damage Only","Struck pedestrian (On Road)",1,0,"PHILLIP","(-35.341431, 149.089602)",-35.341431,149.089602,2020,7,7,"Tuesday",12
+1217824,2019-10-31,"19:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"FORDE","(-35.337536, 149.03181)",-35.337536,149.03181,2019,10,31,"Thursday",19
+1217291,2019-10-21,"09:30","Injury","Struck pedestrian (Off Road)",1,1,"CANBERRA CITY","(-35.285133, 149.134109)",-35.285133,149.134109,2019,10,21,"Monday",9
+1218437,2019-10-18,"15:20","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.285629, 149.13494)",-35.285629,149.13494,2019,10,18,"Friday",15
+1219257,2019-11-21,"08:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"GUNGAHLIN","(-35.186263, 149.119575)",-35.186263,149.119575,2019,11,21,"Thursday",8
+1168364,2017-09-17,"01:35","Property Damage Only","Struck pedestrian (On Road)",1,0,"GUNGAHLIN","(-35.237583, 149.114092)",-35.237583,149.114092,2017,9,17,"Sunday",1
+1153289,2017-01-16,"08:20","Injury","Struck pedestrian (On Road)",1,1,"TURNER","(-35.257777, 149.132579)",-35.257777,149.132579,2017,1,16,"Monday",8
+1195510,2018-10-25,"19:12","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.191181, 149.019555)",-35.191181,149.019555,2018,10,25,"Thursday",19
+1164837,2017-07-21,"13:10","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.278834, 149.13058)",-35.278834,149.13058,2017,7,21,"Friday",13
+1195416,2018-11-03,"04:00","Injury","Struck pedestrian (On Road)",1,1,"AINSLIE","(-35.279813, 149.130567)",-35.279813,149.130567,2018,11,3,"Saturday",4
+1195893,2018-11-13,"15:27","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.277882, 149.124891)",-35.277882,149.124891,2018,11,13,"Tuesday",15
+1057122,2012-01-21,"21:10","Injury","Struck pedestrian (Off Road)",1,1,"DICKSON","(-35.202617, 149.076448)",-35.202617,149.076448,2012,1,21,"Saturday",21
+1230169,2020-07-16,"17:50","Injury","Struck pedestrian (Off Road)",1,1,"LYONS","(-35.346814, 149.079296)",-35.346814,149.079296,2020,7,16,"Thursday",17
+1230165,2020-07-12,"19:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"THEODORE","(-35.330953, 149.078297)",-35.330953,149.078297,2020,7,12,"Sunday",19
+1229284,2020-06-30,"08:40","Property Damage Only","Struck pedestrian (On Road)",1,0,"FORDE","(-35.343817, 149.076374)",-35.343817,149.076374,2020,6,30,"Tuesday",8
+1234491,2020-10-01,"19:58","Injury","Struck pedestrian (On Road)",1,1,"ISABELLA PLAINS","(-35.413251, 149.12093)",-35.413251,149.12093,2020,10,1,"Thursday",19
+1233364,2020-09-04,"12:12","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.182401, 149.110933)",-35.182401,149.110933,2020,9,4,"Friday",12
+1233818,2020-09-16,"14:10","Injury","Struck pedestrian (On Road)",1,1,"AINSLIE","(-35.281097, 149.131454)",-35.281097,149.131454,2020,9,16,"Wednesday",14
+1233557,2020-08-17,"15:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"FORDE","(-35.225007, 149.021576)",-35.225007,149.021576,2020,8,17,"Monday",15
+1234322,2020-09-27,"10:50","Injury","Struck pedestrian (On Road)",1,1,"NICHOLLS","(-35.183096, 149.098853)",-35.183096,149.098853,2020,9,27,"Sunday",10
+1180955,2018-02-17,"17:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"PHILLIP","(-35.284484, 149.123011)",-35.284484,149.123011,2018,2,17,"Saturday",17
+1066319,2013-07-17,"17:30","Injury","Struck pedestrian (On Road)",1,1,"FORDE","(-35.280376, 149.146126)",-35.280376,149.146126,2013,7,17,"Wednesday",17
+1191275,2018-08-29,"12:30","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.186494, 149.136994)",-35.186494,149.136994,2018,8,29,"Wednesday",12
+1112998,2015-06-01,"13:10","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.277666, 149.129367)",-35.277666,149.129367,2015,6,1,"Monday",13
+1213326,2019-08-15,"12:15","Injury","Struck pedestrian (On Road)",1,1,"KINGSLEY","(-35.27701, 149.1248)",-35.27701,149.1248,2019,8,15,"Thursday",12
+1192522,2018-09-18,"06:30","Injury","Collision with parked vehicle",1,1,"CAMPBELL","(-35.289344, 149.153863)",-35.289344,149.153863,2018,9,18,"Tuesday",6
+1173555,2017-11-26,"13:50","Injury","Struck pedestrian (On Road)",1,1,"TURNER","(-35.266172, 149.123134)",-35.266172,149.123134,2017,11,26,"Sunday",13
+1038088,2012-06-13,"14:15","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.311098, 149.141787)",-35.311098,149.141787,2012,6,13,"Wednesday",14
+1219423,2019-09-01,"18:00","Injury","Struck pedestrian (On Road)",1,1,"GORDON","(-35.450634, 149.088865)",-35.450634,149.088865,2019,9,1,"Sunday",18
+1223555,2019-06-02,"13:18","Injury","Struck pedestrian (On Road)",1,1,"FISHER","(-35.35577, 149.054428)",-35.35577,149.054428,2019,6,2,"Sunday",13
+1223793,2020-02-14,"15:44","Injury","Struck pedestrian (On Road)",1,1,"RED HILL","(-35.332486, 149.123032)",-35.332486,149.123032,2020,2,14,"Friday",15
+1223913,2020-02-20,"08:06","Injury","Struck pedestrian (On Road)",1,1,"LYONS","(-35.356816, 149.087572)",-35.356816,149.087572,2020,2,20,"Thursday",8
+1224450,2020-02-25,"16:05","Injury","Struck pedestrian (On Road)",1,1,"TUGGERANONG","(-35.404893, 149.099054)",-35.404893,149.099054,2020,2,25,"Tuesday",16
+1224707,2019-10-17,"23:00","Injury","Struck pedestrian (On Road)",1,1,"CASEY","(-35.159563, 149.098822)",-35.159563,149.098822,2019,10,17,"Thursday",23
+1224724,2020-03-04,"12:00","Injury","Struck pedestrian (On Road)",1,1,"HUME","(-35.312562, 149.131941)",-35.312562,149.131941,2020,3,4,"Wednesday",12
+1218766,2019-11-11,"17:20","Property Damage Only","Struck pedestrian (Off Road)",1,0,"LYONS","(-35.302521, 149.134069)",-35.302521,149.134069,2019,11,11,"Monday",17
+1225330,2020-03-08,"22:00","Injury","Struck pedestrian (Off Road)",1,1,"TUGGERANONG","(-35.297084, 149.134332)",-35.297084,149.134332,2020,3,8,"Sunday",22
+1225621,2020-03-12,"16:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"BARTON","(-35.311487, 149.132897)",-35.311487,149.132897,2020,3,12,"Thursday",16
+1225613,2019-05-06,"08:30","Property Damage Only","Struck pedestrian (Off Road)",1,0,"SPENCE","(-35.193257, 149.056305)",-35.193257,149.056305,2019,5,6,"Monday",8
+1225164,2019-10-04,"14:30","Injury","Struck pedestrian (Off Road)",1,1,"TUGGERANONG","(-35.456018, 149.0886)",-35.456018,149.0886,2019,10,4,"Friday",14
+1202300,2018-12-28,"07:35","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.278488, 149.129911)",-35.278488,149.129911,2018,12,28,"Friday",7
+1208066,2019-05-30,"17:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.251153, 149.135326)",-35.251153,149.135326,2019,5,30,"Thursday",17
+1210888,2019-06-27,"18:39","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.28315, 149.12584)",-35.28315,149.12584,2019,6,27,"Thursday",18
+1062725,2013-04-14,"16:00","Injury","Struck pedestrian (On Road)",1,1,"MAJURA","(-35.320064, 149.20813)",-35.320064,149.20813,2013,4,14,"Sunday",16
+1048971,2012-10-23,"14:10","Property Damage Only","Struck pedestrian (On Road)",1,0,"KINGSTON","(-35.312386, 149.146019)",-35.312386,149.146019,2012,10,23,"Tuesday",14
+1207047,2019-05-18,"13:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.278894, 149.123992)",-35.278894,149.123992,2019,5,18,"Saturday",13
+1225754,2020-03-17,"14:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"BELCONNEN","(-35.235476, 149.058018)",-35.235476,149.058018,2020,3,17,"Tuesday",14
+1227135,2020-05-03,"17:20","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.188561, 149.122395)",-35.188561,149.122395,2020,5,3,"Sunday",17
+1227431,2020-05-14,"11:10","Property Damage Only","Struck pedestrian (On Road)",1,0,"BELCONNEN","(-35.257127, 149.089703)",-35.257127,149.089703,2020,5,14,"Thursday",11
+1227545,2020-03-13,"15:17","Injury","Struck pedestrian (On Road)",1,1,"FRANKLIN","(-35.196293, 149.145805)",-35.196293,149.145805,2020,3,13,"Friday",15
+1227663,2020-01-25,"20:57","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.287142, 149.160546)",-35.287142,149.160546,2020,1,25,"Saturday",20
+1227902,2020-05-14,"14:50","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.243886, 149.064751)",-35.243886,149.064751,2020,5,14,"Thursday",14
+1231765,2020-08-04,"12:00","Injury","Struck pedestrian (Off Road)",1,1,"GRIFFITH","(-35.331994, 149.132638)",-35.331994,149.132638,2020,8,4,"Tuesday",12
+1231561,2020-08-07,"13:10","Injury","Struck pedestrian (On Road)",1,1,"TUGGERANONG","(-35.416967, 149.068636)",-35.416967,149.068636,2020,8,7,"Friday",13
+1057306,2012-05-03,"16:40","Fatal","Struck pedestrian (On Road)",2,2,"WODEN","(-35.347313, 149.099872)",-35.347313,149.099872,2012,5,3,"Thursday",16
+1046532,2012-09-25,"10:16","Injury","Struck pedestrian (On Road)",1,1,"BARTON","(-35.308829, 149.130814)",-35.308829,149.130814,2012,9,25,"Tuesday",10
+1092381,2014-08-06,"17:30","Injury","Struck pedestrian (On Road)",1,1,"AINSLIE","(-35.262425, 149.147201)",-35.262425,149.147201,2014,8,6,"Wednesday",17
+1031219,2012-03-22,"11:05","Property Damage Only","Struck pedestrian (On Road)",1,0,"SYMONSTON","(-35.335523, 149.167755)",-35.335523,149.167755,2012,3,22,"Thursday",11
+1048184,2012-10-17,"17:27","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.277091, 149.126537)",-35.277091,149.126537,2012,10,17,"Wednesday",17
+1123998,2015-11-24,"10:25","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.249437, 149.133926)",-35.249437,149.133926,2015,11,24,"Tuesday",10
+1052775,2013-01-01,"03:00","Injury","Struck pedestrian (On Road)",1,1,"KAMBAH","(-35.39055, 149.07258)",-35.39055,149.07258,2013,1,1,"Tuesday",3
+1079211,2014-01-25,"23:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"TUGGERANONG","(-35.330543, 149.063432)",-35.330543,149.063432,2014,1,25,"Saturday",23
+1095301,2014-09-06,"09:40","Injury","Struck pedestrian (On Road)",1,1,"PHILLIP","(-35.357075, 149.08811)",-35.357075,149.08811,2014,9,6,"Saturday",9
+1114827,2015-07-09,"13:15","Injury","Struck pedestrian (On Road)",1,1,"PHILLIP","(-35.348789, 149.084257)",-35.348789,149.084257,2015,7,9,"Thursday",13
+1049846,2012-11-20,"15:00","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.277535, 149.132106)",-35.277535,149.132106,2012,11,20,"Tuesday",15
+1054203,2013-01-30,"19:14","Injury","Struck pedestrian (On Road)",1,1,"KINGSTON","(-35.230884, 149.034385)",-35.230884,149.034385,2013,1,30,"Wednesday",19
+1132568,2016-04-11,"15:40","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.428445, 149.087345)",-35.428445,149.087345,2016,4,11,"Monday",15
+1091173,2014-07-16,"06:50","Injury","Struck pedestrian (On Road)",1,1,"TURNER","(-35.272041, 149.119728)",-35.272041,149.119728,2014,7,16,"Wednesday",6
+1036569,2012-05-21,"06:35","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.278415, 149.129246)",-35.278415,149.129246,2012,5,21,"Monday",6
+1052048,2012-12-26,"15:10","Injury","Struck pedestrian (On Road)",1,1,"FYSHWICK","(-35.336638, 149.179568)",-35.336638,149.179568,2012,12,26,"Wednesday",15
+1145323,2016-09-30,"15:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"ISABELLA PLAINS","(-35.432263, 149.093415)",-35.432263,149.093415,2016,9,30,"Friday",15
+1205500,2019-04-15,"18:45","Property Damage Only","Struck pedestrian (Off Road)",1,0,"BRUCE","(-35.277634, 149.133982)",-35.277634,149.133982,2019,4,15,"Monday",18
+1037965,2012-06-24,"10:00","Injury","Struck pedestrian (On Road)",1,1,"FLOREY","(-35.226762, 149.051838)",-35.226762,149.051838,2012,6,24,"Sunday",10
+1130662,2015-04-14,"11:39","Property Damage Only","Struck pedestrian (On Road)",1,0,"WATSON","(-35.238927, 149.15364)",-35.238927,149.15364,2015,4,14,"Tuesday",11
+1068769,2013-08-10,"19:15","Injury","Struck pedestrian (On Road)",1,1,"DICKSON","(-35.250175, 149.136678)",-35.250175,149.136678,2013,8,10,"Saturday",19
+1204616,2019-04-09,"14:40","Injury","Struck pedestrian (On Road)",1,1,"AINSLIE","(-35.259878, 149.141811)",-35.259878,149.141811,2019,4,9,"Tuesday",14
+1128157,2016-01-27,"10:45","Injury","Struck pedestrian (On Road)",1,1,"KINGSTON","(-35.313696, 149.146778)",-35.313696,149.146778,2016,1,27,"Wednesday",10
+1130259,2016-02-28,"05:10","Injury","Struck pedestrian (On Road)",1,1,"AINSLIE","(-35.279195, 149.135963)",-35.279195,149.135963,2016,2,28,"Sunday",5
+1209678,2019-06-20,"11:45","Property Damage Only","Struck pedestrian (On Road)",1,0,"BELCONNEN","(-35.237647, 149.068627)",-35.237647,149.068627,2019,6,20,"Thursday",11
+1121518,2015-08-31,"20:10","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.278106, 149.132745)",-35.278106,149.132745,2015,8,31,"Monday",20
+1123683,2015-11-17,"22:42","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.266242, 149.131212)",-35.266242,149.131212,2015,11,17,"Tuesday",22
+1099216,2014-11-12,"19:33","Property Damage Only","Struck pedestrian (Off Road)",1,0,"DICKSON","(-35.279843, 149.110712)",-35.279843,149.110712,2014,11,12,"Wednesday",19
+1048754,2012-11-07,"09:50","Injury","Struck pedestrian (Off Road)",1,1,"FYSHWICK","(-35.325404, 149.179456)",-35.325404,149.179456,2012,11,7,"Wednesday",9
+1131468,2016-03-29,"23:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"HUME","(-35.405938, 149.150021)",-35.405938,149.150021,2016,3,29,"Tuesday",23
+1211558,2019-07-23,"17:48","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.2383, 149.067477)",-35.2383,149.067477,2019,7,23,"Tuesday",17
+1202017,2019-02-08,"15:20","Injury","Struck pedestrian (Off Road)",2,1,"RED HILL","(-35.324106, 149.125542)",-35.324106,149.125542,2019,2,8,"Friday",15
+1130250,2016-02-13,"22:20","Injury","Struck pedestrian (On Road)",1,1,"WATSON","(-35.242282, 149.158411)",-35.242282,149.158411,2016,2,13,"Saturday",22
+1052777,2013-01-03,"10:15","Property Damage Only","Struck pedestrian (On Road)",2,0,"CANBERRA CITY","(-35.260511, 149.132038)",-35.260511,149.132038,2013,1,3,"Thursday",10
+1219852,2018-10-30,"17:00","Injury","Struck pedestrian (On Road)",1,1,"AINSLIE","(-35.280795, 149.131361)",-35.280795,149.131361,2018,10,30,"Tuesday",17
+1220021,2019-11-04,"14:50","Injury","Struck pedestrian (On Road)",1,1,"DICKSON","(-35.250994, 149.139936)",-35.250994,149.139936,2019,11,4,"Monday",14
+1046533,2012-09-26,"15:20","Injury","Struck pedestrian (On Road)",1,1,"KALEEN","(-35.230788, 149.113038)",-35.230788,149.113038,2012,9,26,"Wednesday",15
+1042165,2012-08-07,"08:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"ISABELLA PLAINS","(-35.426242, 149.09243)",-35.426242,149.09243,2012,8,7,"Tuesday",8
+1077586,2013-11-27,"09:30","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.278174, 149.132794)",-35.278174,149.132794,2013,11,27,"Wednesday",9
+1057318,2012-11-22,"18:45","Fatal","Struck pedestrian (On Road)",1,1,"WESTON","(-35.339313, 149.053079)",-35.339313,149.053079,2012,11,22,"Thursday",18
+1099455,2014-02-21,"16:05","Injury","Struck pedestrian (On Road)",1,1,"FYSHWICK","(-35.227655, 149.035092)",-35.227655,149.035092,2014,2,21,"Friday",16
+1062321,2013-05-25,"14:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"WODEN","(-35.349026, 149.091958)",-35.349026,149.091958,2013,5,25,"Saturday",14
+1063461,2013-02-17,"15:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"AMAROO","(-35.17004, 149.120262)",-35.17004,149.120262,2013,2,17,"Sunday",15
+1076960,2013-11-24,"10:45","Injury","Struck pedestrian (Off Road)",1,1,"MACQUARIE","(-35.249346, 149.066028)",-35.249346,149.066028,2013,11,24,"Sunday",10
+1201271,2019-02-19,"08:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"BARTON","(-35.312262, 149.132209)",-35.312262,149.132209,2019,2,19,"Tuesday",8
+1145550,2016-10-16,"09:22","Property Damage Only","Struck pedestrian (Off Road)",1,0,"PHILLIP","(-35.348075, 149.085474)",-35.348075,149.085474,2016,10,16,"Sunday",9
+1141622,2016-07-26,"08:37","Injury","Struck pedestrian (On Road)",1,1,"HOLT","(-35.224469, 149.020743)",-35.224469,149.020743,2016,7,26,"Tuesday",8
+1112981,2015-04-25,"23:50","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.248111, 149.134121)",-35.248111,149.134121,2015,4,25,"Saturday",23
+1149653,2016-11-08,"09:30","Injury","Other - Vehicle to Vehicle",1,1,"CHISHOLM","(-35.42338, 149.12377)",-35.42338,149.12377,2016,11,8,"Tuesday",9
+1122138,2015-10-26,"16:45","Injury","Struck pedestrian (Off Road)",1,1,"AMAROO","(-35.285084, 149.138315)",-35.285084,149.138315,2015,10,26,"Monday",16
+1049098,2012-10-19,"08:02","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.371915, 149.092994)",-35.371915,149.092994,2012,10,19,"Friday",8
+1068770,2013-08-16,"16:56","Fatal","Struck pedestrian (On Road)",1,1,"WODEN","(-35.362074, 149.100712)",-35.362074,149.100712,2013,8,16,"Friday",16
+1094954,2014-09-08,"17:30","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.193339, 149.127875)",-35.193339,149.127875,2014,9,8,"Monday",17
+1097028,2014-09-01,"13:30","Injury","Struck pedestrian (On Road)",1,1,"FYSHWICK","(-35.330009, 149.183362)",-35.330009,149.183362,2014,9,1,"Monday",13
+1147857,2016-11-19,"20:00","Property Damage Only","Struck pedestrian (Off Road)",1,0,"GUNGAHLIN","(-35.198377, 149.122177)",-35.198377,149.122177,2016,11,19,"Saturday",20
+1098277,2014-11-10,"06:32","Injury","Struck pedestrian (Off Road)",1,1,"FLYNN","(-35.209088, 149.042738)",-35.209088,149.042738,2014,11,10,"Monday",6
+1204084,2019-04-02,"07:00","Injury","Struck pedestrian (Off Road)",1,1,"CANBERRA CITY","(-35.301203, 149.142367)",-35.301203,149.142367,2019,4,2,"Tuesday",7
+1099082,2014-11-11,"17:45","Property Damage Only","Struck pedestrian (On Road)",1,0,"KINGSTON","(-35.316134, 149.142378)",-35.316134,149.142378,2014,11,11,"Tuesday",17
+1111676,2015-05-28,"22:00","Injury","Struck pedestrian (On Road)",1,1,"CHARNWOOD","(-35.204811, 149.037593)",-35.204811,149.037593,2015,5,28,"Thursday",22
+1102211,2015-01-09,"10:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.277541, 149.131012)",-35.277541,149.131012,2015,1,9,"Friday",10
+1100879,2014-12-17,"17:00","Injury","Struck pedestrian (On Road)",1,1,"KAMBAH","(-35.382106, 149.05122)",-35.382106,149.05122,2014,12,17,"Wednesday",17
+1032861,2012-04-11,"15:10","Injury","Struck pedestrian (On Road)",1,1,"BARTON","(-35.252302, 149.131099)",-35.252302,149.131099,2012,4,11,"Wednesday",15
+1212032,2019-07-23,"08:30","Injury","Struck pedestrian (On Road)",1,1,"HUME","(-35.311696, 149.132712)",-35.311696,149.132712,2019,7,23,"Tuesday",8
+1212214,2019-05-07,"14:40","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.278621, 149.131116)",-35.278621,149.131116,2019,5,7,"Tuesday",14
+1083966,2014-03-14,"08:30","Property Damage Only","Struck pedestrian (Off Road)",1,0,"WODEN","(-35.357941, 149.097166)",-35.357941,149.097166,2014,3,14,"Friday",8
+1112983,2015-05-08,"09:08","Injury","Struck pedestrian (On Road)",1,1,"LYNEHAM","(-35.251237, 149.124908)",-35.251237,149.124908,2015,5,8,"Friday",9
+1146809,2016-10-30,"00:30","Injury","Struck pedestrian (On Road)",1,1,"WESTON","(-35.340965, 149.053431)",-35.340965,149.053431,2016,10,30,"Sunday",0
+1051009,2012-11-02,"10:09","Fatal","Struck pedestrian (Off Road)",1,1,"PHILLIP","(-35.349047, 149.0857)",-35.349047,149.0857,2012,11,2,"Friday",10
+1111509,2015-04-16,"13:30","Injury","Struck pedestrian (On Road)",1,1,"LYNEHAM","(-35.244939, 149.123398)",-35.244939,149.123398,2015,4,16,"Thursday",13
+1136105,2016-06-04,"17:40","Injury","Struck pedestrian (On Road)",1,1,"FRANKLIN","(-35.193734, 149.150904)",-35.193734,149.150904,2016,6,4,"Saturday",17
+1137433,2016-06-08,"08:35","Property Damage Only","Struck pedestrian (On Road)",1,0,"BELCONNEN","(-35.235828, 149.057992)",-35.235828,149.057992,2016,6,8,"Wednesday",8
+1206644,2018-01-13,"22:42","Injury","Struck pedestrian (On Road)",1,1,"BRADDON","(-35.275857, 149.131061)",-35.275857,149.131061,2018,1,13,"Saturday",22
+1202309,2019-02-26,"17:00","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.239669, 149.074159)",-35.239669,149.074159,2019,2,26,"Tuesday",17
+1114863,2015-07-14,"13:15","Injury","Struck pedestrian (Off Road)",1,1,"PALMERSTON","(-35.2343, 149.04684)",-35.2343,149.04684,2015,7,14,"Tuesday",13
+1082228,2014-03-19,"15:05","Property Damage Only","Struck pedestrian (On Road)",1,0,"PHILLIP","(-35.349037, 149.084251)",-35.349037,149.084251,2014,3,19,"Wednesday",15
+1031912,2012-04-05,"08:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.283883, 149.132121)",-35.283883,149.132121,2012,4,5,"Thursday",8
+1098543,2014-11-12,"14:48","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.279462, 149.127464)",-35.279462,149.127464,2014,11,12,"Wednesday",14
+1108347,2015-04-15,"08:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.27558, 149.127891)",-35.27558,149.127891,2015,4,15,"Wednesday",8
+1078424,2014-01-10,"17:50","Injury","Struck pedestrian (On Road)",1,1,"BRADDON","(-35.270606, 149.133122)",-35.270606,149.133122,2014,1,10,"Friday",17
+1059958,2013-04-19,"13:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.278394, 149.129052)",-35.278394,149.129052,2013,4,19,"Friday",13
+1127948,2016-01-26,"22:10","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.238182, 149.071064)",-35.238182,149.071064,2016,1,26,"Tuesday",22
+1133356,2016-04-10,"19:00","Injury","Struck pedestrian (On Road)",1,1,"FARRER","(-35.376789, 149.109133)",-35.376789,149.109133,2016,4,10,"Sunday",19
+1082001,2014-02-18,"08:20","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.355442, 149.091526)",-35.355442,149.091526,2014,2,18,"Tuesday",8
+1204446,2019-04-09,"17:10","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.184183, 149.133664)",-35.184183,149.133664,2019,4,9,"Tuesday",17
+1112989,2015-05-22,"18:14","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.334435, 149.135552)",-35.334435,149.135552,2015,5,22,"Friday",18
+1145541,2016-10-12,"08:45","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.414007, 149.068077)",-35.414007,149.068077,2016,10,12,"Wednesday",8
+1087388,2014-05-07,"07:55","Injury","Struck pedestrian (On Road)",1,1,"RED HILL","(-35.323553, 149.109556)",-35.323553,149.109556,2014,5,7,"Wednesday",7
+1130908,2015-12-12,"02:59","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.27986, 149.130647)",-35.27986,149.130647,2015,12,12,"Saturday",2
+1220324,2019-12-07,"11:10","Property Damage Only","Struck pedestrian (On Road)",1,0,"DICKSON","(-35.250498, 149.138637)",-35.250498,149.138637,2019,12,7,"Saturday",11
+1063065,2013-06-04,"09:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"DEAKIN","(-35.326899, 149.091732)",-35.326899,149.091732,2013,6,4,"Tuesday",9
+1103819,2015-01-31,"23:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.279585, 149.129057)",-35.279585,149.129057,2015,1,31,"Saturday",23
+1097031,2014-09-11,"22:30","Injury","Struck pedestrian (Off Road)",1,1,"BARTON","(-35.311359, 149.133307)",-35.311359,149.133307,2014,9,11,"Thursday",22
+1090165,2014-07-02,"19:30","Injury","Struck pedestrian (On Road)",1,1,"BRADDON","(-35.275843, 149.131064)",-35.275843,149.131064,2014,7,2,"Wednesday",19
+1082751,2014-03-27,"13:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"TUGGERANONG","(-35.415841, 149.067779)",-35.415841,149.067779,2014,3,27,"Thursday",13
+1068115,2013-08-12,"15:31","Injury","Struck pedestrian (On Road)",1,1,"FLOREY","(-35.225727, 149.047592)",-35.225727,149.047592,2013,8,12,"Monday",15
+1133760,2016-04-26,"15:50","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.343073, 149.087871)",-35.343073,149.087871,2016,4,26,"Tuesday",15
+1037851,2012-05-22,"15:00","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.27944, 149.127678)",-35.27944,149.127678,2012,5,22,"Tuesday",15
+1037926,2012-05-29,"16:45","Property Damage Only","Struck pedestrian (On Road)",1,0,"TUGGERANONG","(-35.415269, 149.067344)",-35.415269,149.067344,2012,5,29,"Tuesday",16
+1102083,2015-01-01,"00:30","Injury","Struck pedestrian (On Road)",2,2,"CANBERRA CITY","(-35.279585, 149.129057)",-35.279585,149.129057,2015,1,1,"Thursday",0
+1139654,2016-07-21,"18:04","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.172903, 149.122918)",-35.172903,149.122918,2016,7,21,"Thursday",18
+1036434,2012-06-03,"11:00","Injury","Struck pedestrian (On Road)",1,1,"CHISHOLM","(-35.417108, 149.127478)",-35.417108,149.127478,2012,6,3,"Sunday",11
+1062300,2013-03-12,"09:15","Injury","Struck pedestrian (On Road)",1,1,"RED HILL","(-35.340764, 149.131784)",-35.340764,149.131784,2013,3,12,"Tuesday",9
+1228916,2020-06-28,"09:45","Injury","Struck pedestrian (On Road)",1,1,"HUME","(-35.458012, 149.091256)",-35.458012,149.091256,2020,6,28,"Sunday",9
+1074533,2013-11-04,"18:40","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.252666, 149.133305)",-35.252666,149.133305,2013,11,4,"Monday",18
+1037940,2012-06-12,"15:40","Injury","Struck pedestrian (On Road)",1,1,"NGUNNAWAL","(-35.179057, 149.125856)",-35.179057,149.125856,2012,6,12,"Tuesday",15
+1206129,2019-04-12,"09:30","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.366531, 149.093948)",-35.366531,149.093948,2019,4,12,"Friday",9
+1124639,2015-12-02,"01:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"GORDON","(-35.449299, 149.088308)",-35.449299,149.088308,2015,12,2,"Wednesday",1
+1107675,2015-03-19,"22:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"WODEN","(-35.260367, 149.130716)",-35.260367,149.130716,2015,3,19,"Thursday",22
+1071403,2013-09-26,"17:29","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.185475, 149.134501)",-35.185475,149.134501,2013,9,26,"Thursday",17
+1139659,2016-07-22,"08:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"GARRAN","(-35.419917, 149.065536)",-35.419917,149.065536,2016,7,22,"Friday",8
+1063056,2013-05-31,"00:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.277558, 149.131173)",-35.277558,149.131173,2013,5,31,"Friday",0
+1068872,2013-07-20,"23:25","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.279505, 149.12907)",-35.279505,149.12907,2013,7,20,"Saturday",23
+1050502,2012-11-30,"08:35","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.200811, 149.150529)",-35.200811,149.150529,2012,11,30,"Friday",8
+1079541,2014-02-04,"15:25","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.239184, 149.067627)",-35.239184,149.067627,2014,2,4,"Tuesday",15
+1049958,2012-11-21,"18:30","Injury","Struck pedestrian (On Road)",1,1,"BRUCE","(-35.242228, 149.089486)",-35.242228,149.089486,2012,11,21,"Wednesday",18
+1130540,2015-03-06,"19:54","Property Damage Only","Struck pedestrian (On Road)",1,0,"YARRALUMLA","(-35.326448, 149.087217)",-35.326448,149.087217,2015,3,6,"Friday",19
+1152348,2017-02-06,"08:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"FORREST","(-35.318557, 149.132896)",-35.318557,149.132896,2017,2,6,"Monday",8
+1086363,2014-04-29,"18:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"GUNGAHLIN","(-35.218244, 149.130804)",-35.218244,149.130804,2014,4,29,"Tuesday",18
+1083984,2014-04-05,"14:40","Injury","Opposite direction side swipe",1,1,"CALWELL","(-35.437173, 149.110394)",-35.437173,149.110394,2014,4,5,"Saturday",14
+1041927,2012-08-02,"08:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"CAMPBELL","(-35.290574, 149.152872)",-35.290574,149.152872,2012,8,2,"Thursday",8
+1101050,2014-12-05,"00:10","Injury","Struck pedestrian (On Road)",1,1,"FRANKLIN","(-35.31585, 149.129397)",-35.31585,149.129397,2014,12,5,"Friday",0
+1095195,2014-09-15,"16:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"CHAPMAN","(-35.356968, 149.036867)",-35.356968,149.036867,2014,9,15,"Monday",16
+1075343,2013-11-23,"21:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"TUGGERANONG","(-35.319716, 149.131873)",-35.319716,149.131873,2013,11,23,"Saturday",21
+1125659,2015-12-11,"16:00","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.281949, 149.132069)",-35.281949,149.132069,2015,12,11,"Friday",16
+1086445,2014-04-30,"07:40","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.338006, 149.082905)",-35.338006,149.082905,2014,4,30,"Wednesday",7
+1102904,2015-01-25,"04:10","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.344608, 149.099006)",-35.344608,149.099006,2015,1,25,"Sunday",4
+1049962,2012-11-22,"08:56","Injury","Struck pedestrian (On Road)",1,1,"MACQUARIE","(-35.251907, 149.06956)",-35.251907,149.06956,2012,11,22,"Thursday",8
+1207669,2018-03-01,"07:15","Property Damage Only","Struck pedestrian (Off Road)",1,0,"HARRISON","(-35.205432, 149.159682)",-35.205432,149.159682,2018,3,1,"Thursday",7
+1097029,2014-09-03,"16:30","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.242388, 149.085286)",-35.242388,149.085286,2014,9,3,"Wednesday",16
+1128162,2016-01-28,"06:00","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.213605, 149.0532)",-35.213605,149.0532,2016,1,28,"Thursday",6
+1090329,2014-07-05,"22:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.279004, 149.129151)",-35.279004,149.129151,2014,7,5,"Saturday",22
+1061225,2013-05-01,"08:30","Injury","Struck pedestrian (On Road)",1,1,"PEARCE","(-35.357256, 149.089001)",-35.357256,149.089001,2013,5,1,"Wednesday",8
+1198691,2018-12-21,"20:00","Injury","Struck pedestrian (On Road)",1,1,"FRANKLIN","(-35.320135, 149.133463)",-35.320135,149.133463,2018,12,21,"Friday",20
+1130100,2015-11-17,"14:40","Injury","Collision with parked vehicle",1,1,"CANBERRA CITY","(-35.278775, 149.133145)",-35.278775,149.133145,2015,11,17,"Tuesday",14
+1078233,2013-09-22,"21:05","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.260533, 149.132234)",-35.260533,149.132234,2013,9,22,"Sunday",21
+1062726,2013-04-17,"18:00","Injury","Struck pedestrian (Off Road)",1,1,"BELCONNEN","(-35.24348, 149.049955)",-35.24348,149.049955,2013,4,17,"Wednesday",18
+1205344,2019-04-20,"12:45","Injury","Struck pedestrian (On Road)",1,1,"AINSLIE","(-35.319302, 149.13352)",-35.319302,149.13352,2019,4,20,"Saturday",12
+1104572,2015-02-19,"09:10","Injury","Struck pedestrian (Off Road)",1,1,"CANBERRA CITY","(-35.288107, 149.139176)",-35.288107,149.139176,2015,2,19,"Thursday",9
+1144828,2016-09-21,"15:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"PEARCE","(-35.362897, 149.087981)",-35.362897,149.087981,2016,9,21,"Wednesday",15
+1100663,2014-12-04,"09:50","Property Damage Only","Struck pedestrian (Off Road)",1,0,"TURNER","(-35.270744, 149.131887)",-35.270744,149.131887,2014,12,4,"Thursday",9
+1159268,2017-05-04,"07:38","Injury","Struck pedestrian (On Road)",1,1,"TURNER","(-35.275659, 149.128623)",-35.275659,149.128623,2017,5,4,"Thursday",7
+1136951,2015-01-06,"14:00","Injury","Struck pedestrian (Off Road)",1,1,"CANBERRA CITY","(-35.277787, 149.13075)",-35.277787,149.13075,2015,1,6,"Tuesday",14
+1166728,2017-08-22,"12:20","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.2795, 149.130473)",-35.2795,149.130473,2017,8,22,"Tuesday",12
+1084203,2014-04-13,"10:30","Injury","Other - Vehicle to Vehicle",2,2,"KAMBAH","(-35.396237, 149.068896)",-35.396237,149.068896,2014,4,13,"Sunday",10
+1111844,2015-05-24,"21:20","Injury","Struck pedestrian (On Road)",1,1,"CHARNWOOD","(-35.20222, 149.031468)",-35.20222,149.031468,2015,5,24,"Sunday",21
+1034835,2012-05-16,"16:22","Injury","Right angle collision",1,1,"CANBERRA CITY","(-35.273436, 149.121886)",-35.273436,149.121886,2012,5,16,"Wednesday",16
+1199483,2019-01-04,"20:00","Fatal","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.249086, 149.071917)",-35.249086,149.071917,2019,1,4,"Friday",20
+1095054,2014-08-16,"05:50","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.347111, 149.099814)",-35.347111,149.099814,2014,8,16,"Saturday",5
+1072593,2013-10-12,"08:20","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.18481, 149.14937)",-35.18481,149.14937,2013,10,12,"Saturday",8
+1178633,2018-02-09,"13:30","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.278934, 149.126029)",-35.278934,149.126029,2018,2,9,"Friday",13
+1130246,2015-07-30,"08:50","Injury","Struck pedestrian (On Road)",1,1,"HOLT","(-35.228336, 149.020879)",-35.228336,149.020879,2015,7,30,"Thursday",8
+1175260,2017-11-29,"16:30","Injury","Other - Vehicle to Vehicle",1,1,"TUGGERANONG","(-35.27732, 149.08692)",-35.27732,149.08692,2017,11,29,"Wednesday",16
+1031331,2012-03-20,"14:50","Injury","Struck pedestrian (On Road)",1,1,"AINSLIE",NA,NA,NA,2012,3,20,"Tuesday",14
+1079499,2013-08-08,"08:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"CHIFLEY","(-35.348161, 149.080947)",-35.348161,149.080947,2013,8,8,"Thursday",8
+1147585,2016-11-03,"15:10","Property Damage Only","Struck pedestrian (On Road)",1,0,"O'CONNOR","(-35.256605, 149.125613)",-35.256605,149.125613,2016,11,3,"Thursday",15
+1202862,2018-10-06,"22:10","Fatal","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.205721, 149.199527)",-35.205721,149.199527,2018,10,6,"Saturday",22
+1210259,2019-06-03,"12:05","Fatal","Struck pedestrian (Off Road)",1,1,"CANBERRA CITY","(-35.299526, 149.116689)",-35.299526,149.116689,2019,6,3,"Monday",12
+1155345,2016-11-10,"13:47","Property Damage Only","Struck pedestrian (On Road)",1,0,"FRANKLIN","(-35.187071, 149.143929)",-35.187071,149.143929,2016,11,10,"Thursday",13
+1121615,2015-09-30,"16:45","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.240594, 149.136989)",-35.240594,149.136989,2015,9,30,"Wednesday",16
+1125334,2015-11-20,"11:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"MAJURA","(-35.29739, 149.186962)",-35.29739,149.186962,2015,11,20,"Friday",11
+1231995,2020-08-20,"19:30","Injury","Struck pedestrian (On Road)",1,1,"AMAROO","(-35.16971, 149.133623)",-35.16971,149.133623,2020,8,20,"Thursday",19
+1130243,2015-01-17,"02:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.277633, 149.131851)",-35.277633,149.131851,2015,1,17,"Saturday",2
+1131082,2016-03-22,"20:56","Injury","Struck pedestrian (On Road)",1,1,"KAMBAH","(-35.38437, 149.065661)",-35.38437,149.065661,2016,3,22,"Tuesday",20
+1094984,2014-09-10,"07:50","Injury","Struck pedestrian (On Road)",1,1,"GORDON","(-35.454599, 149.089865)",-35.454599,149.089865,2014,9,10,"Wednesday",7
+1157245,2017-03-23,"17:50","Injury","Struck pedestrian (On Road)",1,1,"O'CONNOR","(-35.264235, 149.121875)",-35.264235,149.121875,2017,3,23,"Thursday",17
+1056959,2012-11-20,"17:22","Injury","Struck pedestrian (On Road)",1,1,"LYONS","(-35.345953, 149.084185)",-35.345953,149.084185,2012,11,20,"Tuesday",17
+1119120,2015-09-12,"02:30","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.279713, 149.130219)",-35.279713,149.130219,2015,9,12,"Saturday",2
+1117117,2015-08-07,"17:15","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.277014, 149.126549)",-35.277014,149.126549,2015,8,7,"Friday",17
+1086268,2014-05-07,"08:05","Injury","Struck pedestrian (On Road)",1,1,"GIRALANG","(-35.209891, 149.093231)",-35.209891,149.093231,2014,5,7,"Wednesday",8
+1080009,2014-02-07,"15:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"CURTIN","(-35.32764, 149.082414)",-35.32764,149.082414,2014,2,7,"Friday",15
+1094802,2014-09-02,"09:10","Property Damage Only","Struck pedestrian (On Road)",1,0,"FLOREY","(-35.224732, 149.043587)",-35.224732,149.043587,2014,9,2,"Tuesday",9
+1057071,2012-09-12,"15:00","Injury","Struck pedestrian (On Road)",1,1,"NGUNNAWAL","(-35.168867, 149.106279)",-35.168867,149.106279,2012,9,12,"Wednesday",15
+1039979,2012-07-15,"21:37","Injury","Struck pedestrian (On Road)",1,1,"DUNLOP","(-35.190744, 149.024855)",-35.190744,149.024855,2012,7,15,"Sunday",21
+1141453,2016-08-15,"08:25","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.339932, 149.082363)",-35.339932,149.082363,2016,8,15,"Monday",8
+1122956,2015-10-16,"14:40","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.275607, 149.1297)",-35.275607,149.1297,2015,10,16,"Friday",14
+1032496,2012-04-03,"16:45","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.277054, 149.129466)",-35.277054,149.129466,2012,4,3,"Tuesday",16
+1028427,2012-02-14,"08:50","Injury","Struck pedestrian (On Road)",1,1,"KALEEN","(-35.224796, 149.111025)",-35.224796,149.111025,2012,2,14,"Tuesday",8
+1099468,2014-11-21,"08:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"TUGGERANONG","(-35.298037, 149.129249)",-35.298037,149.129249,2014,11,21,"Friday",8
+1130092,2015-04-15,"15:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"BRADDON","(-35.278296, 149.130667)",-35.278296,149.130667,2015,4,15,"Wednesday",15
+1143322,2016-09-09,"18:30","Injury","Struck pedestrian (On Road)",1,1,"NICHOLLS","(-35.184465, 149.084288)",-35.184465,149.084288,2016,9,9,"Friday",18
+1201206,2019-02-07,"14:30","Property Damage Only","Struck pedestrian (Off Road)",1,0,"KINGSTON","(-35.314562, 149.146383)",-35.314562,149.146383,2019,2,7,"Thursday",14
+1065346,2013-06-24,"12:40","Injury","Struck pedestrian (On Road)",1,1,"GRIFFITH","(-35.321053, 149.133541)",-35.321053,149.133541,2013,6,24,"Monday",12
+1080015,2014-02-10,"15:20","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.277124, 149.129354)",-35.277124,149.129354,2014,2,10,"Monday",15
+1119969,2015-09-22,"16:00","Injury","Struck pedestrian (On Road)",1,1,"ACTON","(-35.281751, 149.123662)",-35.281751,149.123662,2015,9,22,"Tuesday",16
+1202032,2019-02-26,"13:09","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.218239, 149.130851)",-35.218239,149.130851,2019,2,26,"Tuesday",13
+1136705,2016-06-09,"18:00","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.185095, 149.132351)",-35.185095,149.132351,2016,6,9,"Thursday",18
+1039639,2012-05-12,"18:40","Injury","Struck pedestrian (On Road)",1,1,"CHARNWOOD","(-35.189396, 149.021587)",-35.189396,149.021587,2012,5,12,"Saturday",18
+1065713,2013-06-25,"15:03","Property Damage Only","Struck pedestrian (On Road)",1,0,"REID","(-35.280731, 149.138266)",-35.280731,149.138266,2013,6,25,"Tuesday",15
+1123391,2015-11-13,"15:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"BRUCE","(-35.242254, 149.089359)",-35.242254,149.089359,2015,11,13,"Friday",15
+1200270,2019-01-31,"14:40","Injury","Struck pedestrian (On Road)",1,1,"AINSLIE","(-35.279468, 149.135703)",-35.279468,149.135703,2019,1,31,"Thursday",14
+1221751,2019-06-13,"14:15","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.282494, 149.130685)",-35.282494,149.130685,2019,6,13,"Thursday",14
+1130524,2015-01-29,"16:54","Injury","Struck pedestrian (On Road)",1,1,"RED HILL","(-35.33198, 149.128362)",-35.33198,149.128362,2015,1,29,"Thursday",16
+1079490,2013-08-18,"12:30","Injury","Struck pedestrian (On Road)",1,1,"HOLDER","(-35.34144, 149.047114)",-35.34144,149.047114,2013,8,18,"Sunday",12
+1051926,2012-10-28,"06:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"STIRLING","(-35.355651, 149.048629)",-35.355651,149.048629,2012,10,28,"Sunday",6
+1127724,2015-08-23,"11:30","Property Damage Only","Struck pedestrian (Off Road)",1,0,"CONDER","(-35.454008, 149.097555)",-35.454008,149.097555,2015,8,23,"Sunday",11
+1143666,2016-09-12,"15:00","Injury","Struck pedestrian (On Road)",1,1,"WESTON","(-35.341435, 149.052288)",-35.341435,149.052288,2016,9,12,"Monday",15
+1134437,2016-05-06,"12:38","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.277406, 149.130811)",-35.277406,149.130811,2016,5,6,"Friday",12
+1091542,2014-07-26,"00:55","Property Damage Only","Struck pedestrian (On Road)",1,0,"PHILLIP","(-35.35245, 149.085457)",-35.35245,149.085457,2014,7,26,"Saturday",0
+1053739,2013-01-23,"08:58","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.278543, 149.130627)",-35.278543,149.130627,2013,1,23,"Wednesday",8
+1136085,2016-05-28,"15:30","Fatal","Struck pedestrian (Off Road)",1,1,"NGUNNAWAL","(-35.173746, 149.110551)",-35.173746,149.110551,2016,5,28,"Saturday",15
+1028560,2012-02-11,"17:00","Injury","Struck pedestrian (On Road)",1,1,"MACARTHUR","(-35.403489, 149.13005)",-35.403489,149.13005,2012,2,11,"Saturday",17
+1083540,2014-03-27,"19:50","Injury","Struck pedestrian (On Road)",1,1,"GRIFFITH","(-35.314969, 149.141042)",-35.314969,149.141042,2014,3,27,"Thursday",19
+1060764,2013-04-30,"13:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"GRIFFITH","(-35.328145, 149.142419)",-35.328145,149.142419,2013,4,30,"Tuesday",13
+1096136,2014-09-30,"10:30","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.238335, 149.067477)",-35.238335,149.067477,2014,9,30,"Tuesday",10
+1135496,2016-05-20,"17:00","Injury","Struck pedestrian (On Road)",1,1,"PHILLIP","(-35.348944, 149.088871)",-35.348944,149.088871,2016,5,20,"Friday",17
+1053720,2012-11-21,"18:45","Property Damage Only","Struck pedestrian (On Road)",1,0,"PEARCE","(-35.355936, 149.075251)",-35.355936,149.075251,2012,11,21,"Wednesday",18
+1130528,2015-02-09,"16:08","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.277135, 149.129453)",-35.277135,149.129453,2015,2,9,"Monday",16
+1113578,2015-06-21,"01:45","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.279774, 149.130474)",-35.279774,149.130474,2015,6,21,"Sunday",1
+1113005,2015-06-04,"21:20","Injury","Struck pedestrian (On Road)",1,1,"HOLT","(-35.222097, 149.015606)",-35.222097,149.015606,2015,6,4,"Thursday",21
+1072866,2013-10-19,"20:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"PALMERSTON","(-35.197901, 149.121701)",-35.197901,149.121701,2013,10,19,"Saturday",20
+1141527,2016-08-04,"09:25","Property Damage Only","Struck pedestrian (On Road)",1,0,"GUNGAHLIN","(-35.184858, 149.130785)",-35.184858,149.130785,2016,8,4,"Thursday",9
+1100406,2014-12-03,"14:53","Property Damage Only","Struck pedestrian (On Road)",1,0,"KAMBAH","(-35.392374, 149.06867)",-35.392374,149.06867,2014,12,3,"Wednesday",14
+1082146,2014-03-14,"20:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.277951, 149.132594)",-35.277951,149.132594,2014,3,14,"Friday",20
+1152328,2016-12-12,"08:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"CHISHOLM","(-35.419552, 149.116856)",-35.419552,149.116856,2016,12,12,"Monday",8
+1193384,2018-09-17,"18:10","Injury","Struck pedestrian (On Road)",1,0,"BELCONNEN","(-35.240502, 149.067479)",-35.240502,149.067479,2018,9,17,"Monday",18
+1057313,2012-10-12,"16:25","Fatal","Struck pedestrian (On Road)",1,1,"COOK","(-35.257384, 149.069091)",-35.257384,149.069091,2012,10,12,"Friday",16
+1074786,2013-05-12,"10:45","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.189022, 149.151287)",-35.189022,149.151287,2013,5,12,"Sunday",10
+1143571,2016-09-09,"15:28","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.238169, 149.067477)",-35.238169,149.067477,2016,9,9,"Friday",15
+1128443,2016-01-14,"14:50","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.279355, 149.127692)",-35.279355,149.127692,2016,1,14,"Thursday",14
+1057061,2012-10-25,"14:50","Injury","Struck pedestrian (On Road)",1,1,"NARRABUNDAH","(-35.332705, 149.154128)",-35.332705,149.154128,2012,10,25,"Thursday",14
+1149369,2016-12-08,"19:30","Injury","Struck pedestrian (On Road)",1,1,"GREENWAY","(-35.415914, 149.064016)",-35.415914,149.064016,2016,12,8,"Thursday",19
+1097673,2014-10-16,"10:20","Injury","Struck pedestrian (On Road)",1,1,"DOWNER","(-35.248265, 149.134115)",-35.248265,149.134115,2014,10,16,"Thursday",10
+1098893,2014-01-05,"11:25","Injury","Struck pedestrian (On Road)",1,1,"AINSLIE","(-35.262262, 149.145279)",-35.262262,149.145279,2014,1,5,"Sunday",11
+1029600,2012-02-18,"21:28","Injury","Struck pedestrian (On Road)",1,1,"BRADDON","(-35.275935, 149.131163)",-35.275935,149.131163,2012,2,18,"Saturday",21
+1057147,2012-02-11,"23:32","Injury","Struck pedestrian (On Road)",1,1,"BRADDON","(-35.27896, 149.129158)",-35.27896,149.129158,2012,2,11,"Saturday",23
+1210896,2019-07-04,"15:05","Injury","Struck pedestrian (On Road)",1,1,"MACQUARIE","(-35.252512, 149.069691)",-35.252512,149.069691,2019,7,4,"Thursday",15
+1054719,2013-02-08,"15:30","Injury","Struck pedestrian (Off Road)",1,1,"BONNER","(-35.160807, 149.135306)",-35.160807,149.135306,2013,2,8,"Friday",15
+1078683,2014-01-05,"18:10","Property Damage Only","Struck pedestrian (On Road)",1,0,"DOWNER","(-35.248265, 149.134115)",-35.248265,149.134115,2014,1,5,"Sunday",18
+1100463,2014-12-02,"08:20","Property Damage Only","Struck pedestrian (Off Road)",1,0,"EVATT","(-35.216872, 149.067489)",-35.216872,149.067489,2014,12,2,"Tuesday",8
+1149546,2016-12-12,"17:45","Injury","Right turn into oncoming vehicle",1,1,"BELCONNEN","(-35.243, 149.073687)",-35.243,149.073687,2016,12,12,"Monday",17
+1144495,2016-09-13,"10:10","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.277113, 149.129254)",-35.277113,149.129254,2016,9,13,"Tuesday",10
+1039925,2012-05-08,"19:21","Injury","Struck pedestrian (On Road)",1,1,"ACTON","(-35.275762, 149.129574)",-35.275762,149.129574,2012,5,8,"Tuesday",19
+1064774,2013-06-21,"21:10","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.279412, 149.133513)",-35.279412,149.133513,2013,6,21,"Friday",21
+1043588,2012-08-25,"09:10","Property Damage Only","Struck pedestrian (On Road)",1,0,"GRIFFITH","(-35.319097, 149.133127)",-35.319097,149.133127,2012,8,25,"Saturday",9
+1039982,2012-07-16,"15:15","Injury","Struck pedestrian (On Road)",1,1,"PHILLIP","(-35.349011, 149.088312)",-35.349011,149.088312,2012,7,16,"Monday",15
+1129937,2016-01-11,"17:35","Injury","Struck pedestrian (On Road)",1,1,"O'CONNOR","(-35.259572, 149.123401)",-35.259572,149.123401,2016,1,11,"Monday",17
+1049109,2012-11-09,"08:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"WODEN","(-35.364231, 149.094256)",-35.364231,149.094256,2012,11,9,"Friday",8
+1072173,2013-09-20,"13:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.277635, 149.131869)",-35.277635,149.131869,2013,9,20,"Friday",13
+1080411,2014-02-17,"14:20","Property Damage Only","Struck pedestrian (Off Road)",1,0,"FYSHWICK","(-35.325769, 149.166889)",-35.325769,149.166889,2014,2,17,"Monday",14
+1073384,2013-02-09,"19:15","Injury","Struck pedestrian (On Road)",1,1,"PALMERSTON","(-35.193652, 149.125262)",-35.193652,149.125262,2013,2,9,"Saturday",19
+1129178,2016-02-24,"16:20","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.278067, 149.126379)",-35.278067,149.126379,2016,2,24,"Wednesday",16
+1130648,2015-03-14,"11:38","Property Damage Only","Struck pedestrian (On Road)",1,0,"O'CONNOR","(-35.443581, 149.112317)",-35.443581,149.112317,2015,3,14,"Saturday",11
+1114525,2015-05-30,"14:55","Injury","Struck pedestrian (On Road)",1,1,"BRUCE","(-35.245717, 149.095277)",-35.245717,149.095277,2015,5,30,"Saturday",14
+1047758,2012-10-26,"18:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"WESTON","(-35.341776, 149.052288)",-35.341776,149.052288,2012,10,26,"Friday",18
+1145041,2016-10-07,"08:45","Injury","Struck pedestrian (On Road)",1,1,"GREENWAY","(-35.354768, 149.091489)",-35.354768,149.091489,2016,10,7,"Friday",8
+1051952,2012-12-20,"07:00","Injury","Struck pedestrian (On Road)",1,1,"CONDER","(-35.457657, 149.102602)",-35.457657,149.102602,2012,12,20,"Thursday",7
+1029619,2012-03-02,"11:40","Injury","Right angle collision",1,1,"GRIFFITH","(-35.319931, 149.131241)",-35.319931,149.131241,2012,3,2,"Friday",11
+1150667,2016-12-26,"17:25","Injury","Struck pedestrian (On Road)",1,1,"PHILLIP","(-35.348621, 149.105789)",-35.348621,149.105789,2016,12,26,"Monday",17
+1138255,2016-06-30,"12:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.278534, 149.130342)",-35.278534,149.130342,2016,6,30,"Thursday",12
+1203861,2019-03-27,"15:50","Injury","Struck pedestrian (Off Road)",1,1,"HARRISON","(-35.188503, 149.158858)",-35.188503,149.158858,2019,3,27,"Wednesday",15
+1210046,2019-06-25,"09:05","Injury","Struck pedestrian (Off Road)",1,1,"BONNER","(-35.157161, 149.137146)",-35.157161,149.137146,2019,6,25,"Tuesday",9
+1108216,2015-03-28,"09:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"CHARNWOOD","(-35.199627, 149.034406)",-35.199627,149.034406,2015,3,28,"Saturday",9
+1050490,2012-11-28,"17:47","Injury","Struck pedestrian (On Road)",1,0,"WODEN","(-35.359373, 149.101935)",-35.359373,149.101935,2012,11,28,"Wednesday",17
+1104731,2015-01-09,"15:10","Injury","Struck pedestrian (On Road)",1,1,"CONDER","(-35.464535, 149.106279)",-35.464535,149.106279,2015,1,9,"Friday",15
+1147477,2016-11-01,"12:45","Property Damage Only","Struck pedestrian (On Road)",1,0,"GRIFFITH","(-35.314994, 149.140979)",-35.314994,149.140979,2016,11,1,"Tuesday",12
+1101068,2014-12-18,"11:05","Injury","Struck pedestrian (Off Road)",1,1,"WANNIASSA","(-35.400006, 149.08682)",-35.400006,149.08682,2014,12,18,"Thursday",11
+1206487,2019-04-28,"21:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"GUNGAHLIN","(-35.221455, 149.146293)",-35.221455,149.146293,2019,4,28,"Sunday",21
+1210045,2019-06-25,"08:15","Property Damage Only","Struck pedestrian (On Road)",1,0,"HUGHES","(-35.343898, 149.098531)",-35.343898,149.098531,2019,6,25,"Tuesday",8
+1032867,2012-04-16,"11:20","Injury","Struck pedestrian (On Road)",1,1,"KALEEN","(-35.218589, 149.103494)",-35.218589,149.103494,2012,4,16,"Monday",11
+1121520,2015-09-24,"08:40","Injury","Struck pedestrian (Off Road)",1,1,"GRIFFITH","(-35.329583, 149.123745)",-35.329583,149.123745,2015,9,24,"Thursday",8
+1039779,2012-04-05,"17:30","Injury","Struck pedestrian (On Road)",1,1,"PHILLIP","(-35.348789, 149.084257)",-35.348789,149.084257,2012,4,5,"Thursday",17
+1101238,2014-12-24,"14:15","Injury","Struck pedestrian (On Road)",1,1,"PHILLIP","(-35.344628, 149.084684)",-35.344628,149.084684,2014,12,24,"Wednesday",14
+1070628,2013-09-14,"07:58","Property Damage Only","Struck pedestrian (On Road)",1,0,"BELCONNEN","(-35.247965, 149.067545)",-35.247965,149.067545,2013,9,14,"Saturday",7
+1084774,2014-04-16,"17:00","Injury","Struck pedestrian (On Road)",1,0,"BRADDON","(-35.280328, 149.128937)",-35.280328,149.128937,2014,4,16,"Wednesday",17
+1026849,2012-01-28,"10:30","Injury","Struck pedestrian (On Road)",1,1,"O'CONNOR","(-35.260511, 149.132038)",-35.260511,149.132038,2012,1,28,"Saturday",10
+1132759,2016-04-16,"18:42","Property Damage Only","Struck pedestrian (On Road)",1,0,"BELCONNEN","(-35.238953, 149.070307)",-35.238953,149.070307,2016,4,16,"Saturday",18
+1087660,2014-05-03,"16:38","Injury","Struck pedestrian (On Road)",1,1,"HARRISON","(-35.231865, 149.144931)",-35.231865,149.144931,2014,5,3,"Saturday",16
+1198583,2018-12-20,"16:30","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.372886, 149.114595)",-35.372886,149.114595,2018,12,20,"Thursday",16
+1120227,2015-09-29,"18:50","Injury","Struck pedestrian (On Road)",1,1,"BRADDON","(-35.277449, 149.134532)",-35.277449,149.134532,2015,9,29,"Tuesday",18
+1203232,2019-03-18,"15:05","Injury","Struck pedestrian (On Road)",1,1,"WODEN","(-35.224358, 149.038099)",-35.224358,149.038099,2019,3,18,"Monday",15
+1032511,2012-04-13,"14:36","Injury","Struck pedestrian (On Road)",1,1,"ACTON","(-35.275692, 149.129686)",-35.275692,149.129686,2012,4,13,"Friday",14
+1146187,2016-10-12,"16:40","Property Damage Only","Struck pedestrian (Off Road)",1,0,"WANNIASSA","(-35.406792, 149.079122)",-35.406792,149.079122,2016,10,12,"Wednesday",16
+1208754,2019-06-06,"15:25","Injury","Struck pedestrian (On Road)",1,1,"CURTIN","(-35.326199, 149.086682)",-35.326199,149.086682,2019,6,6,"Thursday",15
+1136873,2016-05-27,"17:35","Property Damage Only","Struck pedestrian (On Road)",1,0,"BRADDON","(-35.270316, 149.130454)",-35.270316,149.130454,2016,5,27,"Friday",17
+1079698,2013-11-20,"08:10","Property Damage Only","Struck pedestrian (On Road)",1,0,"AINSLIE","(-35.279328, 149.135622)",-35.279328,149.135622,2013,11,20,"Wednesday",8
+1062108,2013-05-08,"15:05","Injury","Struck pedestrian (On Road)",1,1,"RICHARDSON","(-35.42788, 149.11567)",-35.42788,149.11567,2013,5,8,"Wednesday",15
+1037077,2012-06-15,"19:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"WANNIASSA","(-35.405022, 149.098403)",-35.405022,149.098403,2012,6,15,"Friday",19
+1207571,2018-11-15,"18:56","Injury","Struck pedestrian (Off Road)",1,1,"DICKSON","(-35.250934, 149.137704)",-35.250934,149.137704,2018,11,15,"Thursday",18
+1211509,2019-07-16,"17:35","Injury","Struck pedestrian (On Road)",1,1,"TUGGERANONG","(-35.298515, 149.150831)",-35.298515,149.150831,2019,7,16,"Tuesday",17
+1040221,2012-07-25,"16:19","Injury","Struck pedestrian (On Road)",1,1,"BRADDON","(-35.270307, 149.130366)",-35.270307,149.130366,2012,7,25,"Wednesday",16
+1175553,2017-12-31,"16:00","Injury","Struck pedestrian (On Road)",1,1,"CURTIN","(-35.325722, 149.082685)",-35.325722,149.082685,2017,12,31,"Sunday",16
+1207320,2019-05-10,"16:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"WESTON","(-35.341457, 149.052288)",-35.341457,149.052288,2019,5,10,"Friday",16
+1207308,2018-05-30,"18:30","Injury","Struck pedestrian (Off Road)",1,1,"GRIFFITH","(-35.319229, 149.13894)",-35.319229,149.13894,2018,5,30,"Wednesday",18
+1096692,2014-10-09,"12:05","Injury","Struck pedestrian (Off Road)",1,0,"WATSON","(-35.236125, 149.143445)",-35.236125,149.143445,2014,10,9,"Thursday",12
+1204608,2019-03-31,"12:00","Injury","Struck pedestrian (On Road)",1,1,"KAMBAH","(-35.379997, 149.057395)",-35.379997,149.057395,2019,3,31,"Sunday",12
+1048768,2012-11-08,"16:54","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.279109, 149.125873)",-35.279109,149.125873,2012,11,8,"Thursday",16
+1077372,2013-11-22,"12:45","Injury","Struck pedestrian (On Road)",1,1,"WRIGHT","(-35.325634, 149.03914)",-35.325634,149.03914,2013,11,22,"Friday",12
+1244108,2021-03-24,"17:52","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.278394, 149.129051)",-35.278394,149.129051,2021,3,24,"Wednesday",17
+1244833,2021-04-14,"11:04","Injury","Struck pedestrian (On Road)",1,1,"GREENWAY","(-35.420355, 149.067903)",-35.420355,149.067903,2021,4,14,"Wednesday",11
+1054450,2013-02-01,"02:30","Injury","Struck pedestrian (Off Road)",1,1,"BARTON","(-35.211303, 149.110757)",-35.211303,149.110757,2013,2,1,"Friday",2
+1249045,2021-03-11,"13:00","Injury","Struck pedestrian (Off Road)",1,1,"NARRABUNDAH","(-35.331581, 149.154687)",-35.331581,149.154687,2021,3,11,"Thursday",13
+1239035,2020-12-23,"10:00","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.239783, 149.060975)",-35.239783,149.060975,2020,12,23,"Wednesday",10
+1237837,2020-11-09,"09:30","Injury","Struck pedestrian (Off Road)",1,1,"KINGSTON","(-35.317527, 149.140087)",-35.317527,149.140087,2020,11,9,"Monday",9
+1249042,2021-02-12,"19:16","Property Damage Only","Struck pedestrian (On Road)",1,0,"DICKSON","(-35.249489, 149.135573)",-35.249489,149.135573,2021,2,12,"Friday",19
+1219054,2019-11-14,"08:30","Injury","Struck pedestrian (On Road)",1,1,"LYNEHAM","(-35.25252, 149.124517)",-35.25252,149.124517,2019,11,14,"Thursday",8
+1174237,2017-12-03,"12:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"BELCONNEN","(-35.24511, 149.064683)",-35.24511,149.064683,2017,12,3,"Sunday",12
+1234611,2020-10-08,"09:15","Property Damage Only","Struck pedestrian (Off Road)",2,0,"BARTON","(-35.306421, 149.133432)",-35.306421,149.133432,2020,10,8,"Thursday",9
+1249996,2021-07-01,"16:30","Property Damage Only","Struck pedestrian (On Road)",1,0,"GREENWAY","(-35.415882, 149.06781)",-35.415882,149.06781,2021,7,1,"Thursday",16
+1244762,2020-11-20,"21:30","Injury","Struck pedestrian (On Road)",1,1,"BRADDON","(-35.27477, 149.132538)",-35.27477,149.132538,2020,11,20,"Friday",21
+1236284,2020-11-07,"15:30","Injury","Struck pedestrian (On Road)",1,1,"GRIFFITH","(-35.325872, 149.153929)",-35.325872,149.153929,2020,11,7,"Saturday",15
+1247769,2021-05-23,"20:25","Property Damage Only","Struck pedestrian (On Road)",1,0,"DOWNER","(-35.248715, 149.136173)",-35.248715,149.136173,2021,5,23,"Sunday",20
+1247764,2021-05-15,"18:30","Injury","Struck pedestrian (On Road)",1,1,"BRUCE","(-35.240288, 149.091503)",-35.240288,149.091503,2021,5,15,"Saturday",18
+1243682,2021-02-27,"15:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.280815, 149.132298)",-35.280815,149.132298,2021,2,27,"Saturday",15
+1245863,2021-03-14,"19:00","Injury","Struck pedestrian (Off Road)",1,1,"TUGGERANONG","(-35.294877, 149.143195)",-35.294877,149.143195,2021,3,14,"Sunday",19
+1236487,2020-11-02,"20:26","Injury","Struck pedestrian (On Road)",1,1,"CAMPBELL","(-35.291231, 149.144376)",-35.291231,149.144376,2020,11,2,"Monday",20
+1239659,2021-01-03,"14:15","Injury","Struck pedestrian (On Road)",1,1,"WESTON","(-35.341457, 149.052288)",-35.341457,149.052288,2021,1,3,"Sunday",14
+1247491,2021-05-22,"10:10","Property Damage Only","Struck pedestrian (Off Road)",1,0,"HAWKER","(-35.250555, 149.041628)",-35.250555,149.041628,2021,5,22,"Saturday",10
+1245869,2021-04-21,"14:00","Injury","Struck pedestrian (On Road)",1,1,"NARRABUNDAH","(-35.324787, 149.155669)",-35.324787,149.155669,2021,4,21,"Wednesday",14
+1232892,2020-08-28,"16:20","Property Damage Only","Struck pedestrian (On Road)",1,0,"FLOREY","(-35.226012, 149.054495)",-35.226012,149.054495,2020,8,28,"Friday",16
+1249582,2021-06-18,"14:50","Injury","Struck pedestrian (On Road)",1,1,"GUNGAHLIN","(-35.186254, 149.13453)",-35.186254,149.13453,2021,6,18,"Friday",14
+1235773,2020-11-01,"00:44","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.279563, 149.128959)",-35.279563,149.128959,2020,11,1,"Sunday",0
+1248099,2021-05-28,"17:45","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.23855, 149.076548)",-35.23855,149.076548,2021,5,28,"Friday",17
+1246095,2021-05-03,"09:50","Property Damage Only","Struck pedestrian (On Road)",1,0,"WANNIASSA","(-35.404141, 149.098226)",-35.404141,149.098226,2021,5,3,"Monday",9
+1247496,2021-05-24,"10:40","Injury","Struck pedestrian (On Road)",1,1,"HOLT","(-35.223569, 149.036927)",-35.223569,149.036927,2021,5,24,"Monday",10
+1241472,2020-12-10,"09:30","Injury","Struck pedestrian (On Road)",1,1,"FRANKLIN","(-35.210181, 149.138502)",-35.210181,149.138502,2020,12,10,"Thursday",9
+1241698,2020-07-31,"09:50","Injury","Struck pedestrian (Off Road)",1,1,"CONDER","(-35.457557, 149.093305)",-35.457557,149.093305,2020,7,31,"Friday",9
+1241705,2020-11-19,"23:30","Injury","Struck pedestrian (On Road)",1,1,"KINGSTON","(-35.310927, 149.145175)",-35.310927,149.145175,2020,11,19,"Thursday",23
+1243374,2020-06-22,"18:30","Injury","Struck pedestrian (On Road)",1,1,"KALEEN","(-35.333956, 149.326601)",-35.333956,149.326601,2020,6,22,"Monday",18
+1242690,2021-03-02,"08:10","Property Damage Only","Struck pedestrian (On Road)",2,0,"LYNEHAM","(-35.244336, 149.127097)",-35.244336,149.127097,2021,3,2,"Tuesday",8
+1243996,2021-03-19,"10:38","Property Damage Only","Struck pedestrian (On Road)",1,0,"PHILLIP","(-35.351851, 149.088881)",-35.351851,149.088881,2021,3,19,"Friday",10
+1220320,2019-12-06,"13:45","Property Damage Only","Struck pedestrian (On Road)",1,0,"GREENWAY","(-35.421525, 149.072103)",-35.421525,149.072103,2019,12,6,"Friday",13
+1244589,2020-09-14,"15:00","Property Damage Only","Struck pedestrian (Off Road)",1,0,"RICHARDSON","(-35.416704, 149.135105)",-35.416704,149.135105,2020,9,14,"Monday",15
+1246439,2021-05-03,"16:30","Injury","Struck pedestrian (Off Road)",1,1,"CANBERRA CITY","(-35.277991, 149.132638)",-35.277991,149.132638,2021,5,3,"Monday",16
+1235815,2020-10-12,"10:20","Injury","Struck pedestrian (On Road)",1,1,"GREENWAY","(-35.415503, 149.067522)",-35.415503,149.067522,2020,10,12,"Monday",10
+1214808,2019-09-09,"16:40","Injury","Struck pedestrian (Off Road)",1,1,"WRIGHT","(-35.318647, 149.035378)",-35.318647,149.035378,2019,9,9,"Monday",16
+1236737,2020-10-29,"08:45","Injury","Struck pedestrian (On Road)",1,1,"GREENWAY","(-35.371915, 149.092772)",-35.371915,149.092772,2020,10,29,"Thursday",8
+1241946,2021-02-26,"09:35","Property Damage Only","Struck pedestrian (On Road)",1,0,"TURNER","(-35.263778, 149.124979)",-35.263778,149.124979,2021,2,26,"Friday",9
+1105134,2014-03-24,"15:00","Property Damage Only","Struck pedestrian (On Road)",1,0,"NICHOLLS","(-35.179959, 149.133913)",-35.179959,149.133913,2014,3,24,"Monday",15
+1240149,2020-12-18,"19:37","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.276049, 149.132209)",-35.276049,149.132209,2020,12,18,"Friday",19
+1235981,2020-11-02,"10:35","Injury","Struck pedestrian (On Road)",1,1,"ACTON","(-35.276399, 149.125554)",-35.276399,149.125554,2020,11,2,"Monday",10
+1241714,2021-02-15,"19:09","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.237486, 149.06286)",-35.237486,149.06286,2021,2,15,"Monday",19
+1243056,2021-02-24,"11:45","Injury","Struck pedestrian (On Road)",1,1,"DICKSON","(-35.249719, 149.136991)",-35.249719,149.136991,2021,2,24,"Wednesday",11
+1247101,2021-05-16,"16:30","Injury","Struck pedestrian (On Road)",1,1,"FISHER","(-35.363361, 149.055488)",-35.363361,149.055488,2021,5,16,"Sunday",16
+1249697,2021-06-23,"12:40","Injury","Struck pedestrian (On Road)",1,1,"BELCONNEN","(-35.242407, 149.059298)",-35.242407,149.059298,2021,6,23,"Wednesday",12
+1236673,2020-11-16,"09:15","Injury","Struck pedestrian (Off Road)",1,1,"CANBERRA CITY","(-35.279727, 149.125324)",-35.279727,149.125324,2020,11,16,"Monday",9
+1250708,2021-07-06,"07:00","Injury","Struck pedestrian (On Road)",1,1,"RED HILL","(-35.442848, 149.129881)",-35.442848,149.129881,2021,7,6,"Tuesday",7
+1244842,2021-04-15,"19:25","Property Damage Only","Struck pedestrian (On Road)",1,0,"HARRISON","(-35.200757, 149.161191)",-35.200757,149.161191,2021,4,15,"Thursday",19
+1248633,2021-06-07,"18:42","Property Damage Only","Struck pedestrian (On Road)",1,0,"CANBERRA CITY","(-35.27971, 149.12534)",-35.27971,149.12534,2021,6,7,"Monday",18
+1247309,2021-05-20,"13:30","Injury","Struck pedestrian (On Road)",1,1,"CANBERRA CITY","(-35.280014, 149.126728)",-35.280014,149.126728,2021,5,20,"Thursday",13
